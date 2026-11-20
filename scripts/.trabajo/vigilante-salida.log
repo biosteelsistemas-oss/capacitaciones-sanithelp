@@ -1,0 +1,2072 @@
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[29/10/2026, 9:35:44 a. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[29/10/2026, 10:24:39 a. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[29/10/2026, 10:28:37 a. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+[29/10/2026, 10:36:14 a. m.] Convirtiendo "Induccion_Gestion_Humana_SanitHelp_1.pdf" (fecha 2026-10-29)…
+Agregué la capacitación **Programa de inducción corporativa** (`induccion-gestion-humana`), con 16 diapositivas. El validador respondió "OK: 30 capacitaciones válidas". No ejecuté el build ni `vercel`, como pedían las instrucciones.
+
+- **Es nueva:** ninguna capacitación existente trata este tema. Las de reglamento interno y código de ética tocan puntos parecidos, pero no son una inducción.
+- **Contenido:** incluye todo el documento original (28 páginas), agrupado en 16 diapositivas:
+  - **Empresa:** quiénes somos, misión, visión 2030, política y objetivos de calidad, valores, las dos líneas de servicio, el modelo de atención PyP y la propuesta de valor.
+  - **Vinculación:** contrato, período de prueba, horarios por cargo, seguridad social y prestaciones.
+  - **Convivencia y SST:** reglas de convivencia, confidencialidad, código de conducta, reporte de accidentes, peligros y controles.
+  - **Seguimiento:** ruta de 90 días, lista de verificación de ingreso y contactos.
+
+  Revisé los horarios y la suma de horas de las semanas A y B; son coherentes con lo que dice el documento.
+- **Información que añadí:**
+  - La obligación de hacer la inducción, según el Decreto 1072 de 2015.
+  - Las definiciones de accidente de trabajo (Ley 1562 de 2012), incidente y acoso laboral.
+  - La reserva de la historia clínica (Resolución 1995 de 1999), con una señal de alerta y la conducta ante un pinchazo.
+  - Un caso práctico "¿Qué haría usted?" con 5 situaciones.
+- **Datos personales:** los contactos de la diapositiva 14 (nombres, correos y celulares de gerencia, coordinación, enfermería y Gestión Humana) vienen del documento original.
+- **Fotos:** todas son nuevas y no se repiten.
+  - Portada: una enfermera tomando la presión a un trabajador.
+  - "Lo que hacemos": un trabajador en una prueba de espirometría ocupacional.
+  - "Convivencia y confidencialidad": una profesional de la salud registrando información en el computador.
+
+  Descarté 7 fotos que no correspondían al tema.
+- **Evaluaciones:** 5 preguntas de pre-test y 5 distintas de post-test en `lib/evaluacionesImportadas.js`, con la respuesta correcta en distintas posiciones.
+- **Resultado:** quedó escrito en `scripts/.trabajo/resultado.json` con estado "creada".
+Fotos en uso:
+  canecas-segregacion-hospital.jpg: pgirasa #1
+  guardian-cortopunzantes.jpg: pgirasa #8
+  almacenamiento-residuos-biologicos.jpg: pgirasa #10
+  vigia-dialogo.jpg: vigia-sst #1
+  fundamentos-senalizacion.jpg: vigia-sst #2
+  fundamentos-portada.jpg: fundamentos-sg-sst #1
+  piso-mojado.jpg: identificacion-peligros #1
+  acto-inseguro-alturas.jpg: identificacion-peligros #7
+  cableado-desordenado.jpg: identificacion-peligros #8
+  registro-evidencia.jpg: investigacion-incidentes #1
+  inspecciones-checklist.jpg: inspecciones-seguridad #1
+  vigia-inspeccion.jpg: inspecciones-seguridad #3
+  riesgo-bio-portada.jpg: riesgo-biologico #1
+  riesgo-bio-simbolo.jpg: riesgo-biologico #2
+  riesgo-bio-guantes.jpg: riesgo-biologico #5
+  emergencias-punto-encuentro.jpg: plan-emergencias #1
+  emergencias-ruta.jpg: plan-emergencias #4
+  emergencias-portada.jpg: plan-emergencias #7
+  actividad-fisica.jpg: estilos-vida-saludables #1
+  estilos-ejercicio.jpg: estilos-vida-saludables #3
+  alimentacion.jpg: estilos-vida-saludables #4
+  pausa-activa.jpg: estilos-vida-saludables #5
+  hidratacion.jpg: estilos-vida-saludables #8
+  plagas-tecnico.jpg: manejo-integrado-plagas #1
+  cucaracha.jpg: manejo-integrado-plagas #9
+  bombillo-led.jpg: ahorro-energia #1
+  energia-medidor.jpg: ahorro-energia #2
+  grifo-goteo.jpg: ahorro-agua #1
+  agua-medidor.jpg: ahorro-agua #2
+  paneles-solares.jpg: huella-carbono #1
+  huella-emisiones.jpg: huella-carbono #2
+  huella-reciclaje.jpg: huella-carbono #9
+  vigia-reunion.jpg: planeacion-sg-sst #1
+  fuego-portada.jpg: teoria-fuego-extintores #1
+  fuego-entrenamiento.jpg: teoria-fuego-extintores #4
+  extintor-pared.jpg: teoria-fuego-extintores #8
+  liderazgo-portada.jpg: liderazgo-sst #1
+  liderazgo-cable-danado.jpg: liderazgo-sst #6
+  botiquin.jpg: brigada-salud #1
+  brigada-salud-rcp.jpg: brigada-salud #2
+  brigada-salud-vendaje.jpg: brigada-salud #6
+  exposicion-portada.jpg: exposicion-riesgo-biologico #1
+  exposicion-jeringa.jpg: exposicion-riesgo-biologico #2
+  exposicion-lavado.jpg: exposicion-riesgo-biologico #6
+  fundamentos-auditoria.jpg: reporte-accidentes-trabajo #1
+  epp-salud.jpg: protocolo-bioseguridad #1
+  protocolo-tapabocas.jpg: protocolo-bioseguridad #2
+  lavado-manos.jpg: protocolo-bioseguridad #4
+  contenedor-agujas.jpg: protocolo-bioseguridad #5
+  protocolo-desinfeccion.jpg: protocolo-bioseguridad #7
+  brigadistas-portada.jpg: conformacion-brigadistas #1
+  brigadistas-entrenamiento.jpg: conformacion-brigadistas #2
+  brigadistas-camilla.jpg: conformacion-brigadistas #6
+  consulta-paciente.jpg: atencion-pacientes #1
+  atencion-recepcion.jpg: atencion-pacientes #2
+  manilla-identificacion.jpg: atencion-pacientes #8
+  entrenamiento-brigada.jpg: capacitacion-brigadistas #1
+  apreton-manos-oficina.jpg: codigo-etica #1
+  enfermera-tension-paciente.jpg: codigo-etica #5
+  portatil-bloqueado.jpg: codigo-etica #8
+  postura-escritorio.jpg: higiene-postural #1
+  ajuste-puesto.jpg: higiene-postural #5
+  toma-muestra-postura.jpg: higiene-postural #9
+  higiene-manos-clinica.jpg: lavado-manos #1
+  gel-alcoholico.jpg: lavado-manos #5
+  manos-chorro-agua.jpg: lavado-manos #7
+  reunion-equipe-salud.jpg: reglamento-interno #1
+  firma-documento.jpg: reglamento-interno #2
+  reloj-marcacion.jpg: reglamento-interno #5
+  enfermera-protegida-epp.jpg: uso-epp #1
+  epp-atencion-primaria.jpg: uso-epp #5
+  colocacion-epp-entrenamiento.jpg: uso-epp #7
+  estiramiento-brazos-sentada.jpg: pausas-activas #1
+  trabajo-computador-escritorio.jpg: pausas-activas #2
+  estiramiento-cuello-sentada.jpg: pausas-activas #7
+  enfermera-toma-presion.jpg: induccion-gestion-humana #1
+  trabajador-espirometria.jpg: induccion-gestion-humana #5
+  consultorio-registro-computador.jpg: induccion-gestion-humana #9
+OK: 30 capacitaciones válidas.
+[29/10/2026, 10:43:59 a. m.] ✔ "Programa de inducción corporativa" creada (16 diapositivas, id induccion-gestion-humana).
+[29/10/2026, 10:43:59 a. m.] Validando y compilando…
+Fotos en uso:
+  canecas-segregacion-hospital.jpg: pgirasa #1
+  guardian-cortopunzantes.jpg: pgirasa #8
+  almacenamiento-residuos-biologicos.jpg: pgirasa #10
+  vigia-dialogo.jpg: vigia-sst #1
+  fundamentos-senalizacion.jpg: vigia-sst #2
+  fundamentos-portada.jpg: fundamentos-sg-sst #1
+  piso-mojado.jpg: identificacion-peligros #1
+  acto-inseguro-alturas.jpg: identificacion-peligros #7
+  cableado-desordenado.jpg: identificacion-peligros #8
+  registro-evidencia.jpg: investigacion-incidentes #1
+  inspecciones-checklist.jpg: inspecciones-seguridad #1
+  vigia-inspeccion.jpg: inspecciones-seguridad #3
+  riesgo-bio-portada.jpg: riesgo-biologico #1
+  riesgo-bio-simbolo.jpg: riesgo-biologico #2
+  riesgo-bio-guantes.jpg: riesgo-biologico #5
+  emergencias-punto-encuentro.jpg: plan-emergencias #1
+  emergencias-ruta.jpg: plan-emergencias #4
+  emergencias-portada.jpg: plan-emergencias #7
+  actividad-fisica.jpg: estilos-vida-saludables #1
+  estilos-ejercicio.jpg: estilos-vida-saludables #3
+  alimentacion.jpg: estilos-vida-saludables #4
+  pausa-activa.jpg: estilos-vida-saludables #5
+  hidratacion.jpg: estilos-vida-saludables #8
+  plagas-tecnico.jpg: manejo-integrado-plagas #1
+  cucaracha.jpg: manejo-integrado-plagas #9
+  bombillo-led.jpg: ahorro-energia #1
+  energia-medidor.jpg: ahorro-energia #2
+  grifo-goteo.jpg: ahorro-agua #1
+  agua-medidor.jpg: ahorro-agua #2
+  paneles-solares.jpg: huella-carbono #1
+  huella-emisiones.jpg: huella-carbono #2
+  huella-reciclaje.jpg: huella-carbono #9
+  vigia-reunion.jpg: planeacion-sg-sst #1
+  fuego-portada.jpg: teoria-fuego-extintores #1
+  fuego-entrenamiento.jpg: teoria-fuego-extintores #4
+  extintor-pared.jpg: teoria-fuego-extintores #8
+  liderazgo-portada.jpg: liderazgo-sst #1
+  liderazgo-cable-danado.jpg: liderazgo-sst #6
+  botiquin.jpg: brigada-salud #1
+  brigada-salud-rcp.jpg: brigada-salud #2
+  brigada-salud-vendaje.jpg: brigada-salud #6
+  exposicion-portada.jpg: exposicion-riesgo-biologico #1
+  exposicion-jeringa.jpg: exposicion-riesgo-biologico #2
+  exposicion-lavado.jpg: exposicion-riesgo-biologico #6
+  fundamentos-auditoria.jpg: reporte-accidentes-trabajo #1
+  epp-salud.jpg: protocolo-bioseguridad #1
+  protocolo-tapabocas.jpg: protocolo-bioseguridad #2
+  lavado-manos.jpg: protocolo-bioseguridad #4
+  contenedor-agujas.jpg: protocolo-bioseguridad #5
+  protocolo-desinfeccion.jpg: protocolo-bioseguridad #7
+  brigadistas-portada.jpg: conformacion-brigadistas #1
+  brigadistas-entrenamiento.jpg: conformacion-brigadistas #2
+  brigadistas-camilla.jpg: conformacion-brigadistas #6
+  consulta-paciente.jpg: atencion-pacientes #1
+  atencion-recepcion.jpg: atencion-pacientes #2
+  manilla-identificacion.jpg: atencion-pacientes #8
+  entrenamiento-brigada.jpg: capacitacion-brigadistas #1
+  apreton-manos-oficina.jpg: codigo-etica #1
+  enfermera-tension-paciente.jpg: codigo-etica #5
+  portatil-bloqueado.jpg: codigo-etica #8
+  postura-escritorio.jpg: higiene-postural #1
+  ajuste-puesto.jpg: higiene-postural #5
+  toma-muestra-postura.jpg: higiene-postural #9
+  higiene-manos-clinica.jpg: lavado-manos #1
+  gel-alcoholico.jpg: lavado-manos #5
+  manos-chorro-agua.jpg: lavado-manos #7
+  reunion-equipe-salud.jpg: reglamento-interno #1
+  firma-documento.jpg: reglamento-interno #2
+  reloj-marcacion.jpg: reglamento-interno #5
+  enfermera-protegida-epp.jpg: uso-epp #1
+  epp-atencion-primaria.jpg: uso-epp #5
+  colocacion-epp-entrenamiento.jpg: uso-epp #7
+  estiramiento-brazos-sentada.jpg: pausas-activas #1
+  trabajo-computador-escritorio.jpg: pausas-activas #2
+  estiramiento-cuello-sentada.jpg: pausas-activas #7
+  enfermera-toma-presion.jpg: induccion-gestion-humana #1
+  trabajador-espirometria.jpg: induccion-gestion-humana #5
+  consultorio-registro-computador.jpg: induccion-gestion-humana #9
+OK: 30 capacitaciones válidas.
+
+> capacitaciones-sanithelp@1.0.0 build
+> npm run build --prefix client
+
+
+> sanithelp-client@1.0.0 build
+> vite build
+
+[36mvite v6.4.5 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 290 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                                 [39m[1m[2m  0.78 kB[22m[1m[22m[2m │ gzip:   0.42 kB[22m
+[2mdist/[22m[32massets/logo_sanithelp-DN5M4jav.png         [39m[1m[2m 21.12 kB[22m[1m[22m
+[2mdist/[22m[32massets/icono_sanithelp-CVN97P9g.png        [39m[1m[2m 50.30 kB[22m[1m[22m
+[2mdist/[22m[35massets/index-pfXkXNJE.css                  [39m[1m[2m 39.08 kB[22m[1m[22m[2m │ gzip:   8.51 kB[22m
+[2mdist/[22m[36massets/purify.es-BwoZCkIS.js               [39m[1m[2m 22.03 kB[22m[1m[22m[2m │ gzip:   8.77 kB[22m
+[2mdist/[22m[36massets/jspdf.plugin.autotable-DRvDfbka.js  [39m[1m[2m 39.68 kB[22m[1m[22m[2m │ gzip:  12.81 kB[22m
+[2mdist/[22m[36massets/index.es-CGf5lZd-.js                [39m[1m[2m159.78 kB[22m[1m[22m[2m │ gzip:  53.56 kB[22m
+[2mdist/[22m[36massets/html2canvas.esm-QH1iLAAe.js         [39m[1m[2m202.38 kB[22m[1m[22m[2m │ gzip:  48.04 kB[22m
+[2mdist/[22m[36massets/jspdf.es.min-0LX7LS9p.js            [39m[1m[2m358.17 kB[22m[1m[22m[2m │ gzip: 118.09 kB[22m
+[2mdist/[22m[36massets/index-znkrxTwe.js                   [39m[1m[33m564.40 kB[39m[22m[2m │ gzip: 172.55 kB[22m
+[33m
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+[32m✓ built in 18.05s[39m
+[29/10/2026, 10:44:25 a. m.] Subiendo a Vercel (producción)…
+Vercel CLI 59.26.0 (Node.js 24.14.0)
+Deploying capacitaciones-sanithelp
+Uploading [--------------------] (0.0B/945.2KB)
+Uploading [=====---------------] (245.7KB/945.2KB)
+Uploading [==========----------] (485.7KB/945.2KB)
+Uploading [===============-----] (712.5KB/945.2KB)
+Uploading [====================] (945.2KB/945.2KB)
+  Inspect         https://vercel.com/ravaloscarivan-7847s-projects/capacitaciones-sanithelp/FaNooxe9wuB6kKStoDkreLLogUxR
+  Production      https://capacitaciones-sanithelp-bayfkkj5p.vercel.app
+https://capacitaciones-sanithelp-bayfkkj5p.vercel.appBuilding…
+Building…
+Running build in Washington, D.C., USA (East) – iad1
+Build machine configuration: 2 cores, 8 GB
+Retrieving list of deployment files...
+Downloading 137 deployment files...
+Restored build cache from previous deployment (56PoSEXrezup7ocCodFNcRozjGcS)
+Running "vercel build"
+Vercel CLI 65.4.0
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Running "install" command: `npm install && npm install --prefix client`...
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+up to date, audited 95 packages in 750ms
+23 packages are looking for funding
+run `npm fund` for details
+found 0 vulnerabilities
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+up to date, audited 92 packages in 1s
+10 packages are looking for funding
+run `npm fund` for details
+5 vulnerabilities (2 moderate, 2 high, 1 critical)
+To address all issues (including breaking changes), run:
+npm audit fix --force
+Run `npm audit` for details.
+npm warn install-scripts 2 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   core-js@3.51.0 (postinstall: node -e "try{require('./postinstall')}catch(e){}")
+npm warn install-scripts   esbuild@0.25.12 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+> capacitaciones-sanithelp@1.0.0 build
+> npm run build --prefix client
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+> sanithelp-client@1.0.0 build
+> vite build
+vite v6.4.5 building for production...
+transforming...
+✓ 290 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                   0.78 kB │ gzip:   0.42 kB
+dist/assets/logo_sanithelp-DN5M4jav.png          21.12 kB
+dist/assets/icono_sanithelp-CVN97P9g.png         50.30 kB
+dist/assets/index-pfXkXNJE.css                   39.08 kB │ gzip:   8.51 kB
+dist/assets/purify.es-BwoZCkIS.js                22.03 kB │ gzip:   8.77 kB
+dist/assets/jspdf.plugin.autotable-DRvDfbka.js   39.68 kB │ gzip:  12.81 kB
+dist/assets/index.es-CGf5lZd-.js                159.78 kB │ gzip:  53.56 kB
+dist/assets/html2canvas.esm-QH1iLAAe.js         202.38 kB │ gzip:  48.04 kB
+dist/assets/jspdf.es.min-0LX7LS9p.js            358.17 kB │ gzip: 118.09 kB
+dist/assets/index-znkrxTwe.js                   564.40 kB │ gzip: 172.55 kB
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 4.96s
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Installing dependencies...
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+up to date in 326ms
+23 packages are looking for funding
+run `npm fund` for details
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Build Completed in /vercel/output [12s]
+Deploying outputs...
+[2K[1A[2K[G  Production      https://capacitaciones-sanithelp-bayfkkj5p.vercel.app
+Completing…
+▲ Aliased         https://capacitaciones-sanithelp.vercel.app
+
+✓ Ready in 22s
+
+Next steps:
+- Check the deployment response:
+  vercel curl https://capacitaciones-sanithelp-bayfkkj5p.vercel.app
+- View build logs:
+  vercel inspect capacitaciones-sanithelp-bayfkkj5p.vercel.app --logs
+- Create a new deployment from the same source:
+  vercel redeploy capacitaciones-sanithelp-bayfkkj5p.vercel.app
+[29/10/2026, 10:44:51 a. m.] ✔ Publicado. Las capacitaciones nuevas ya se ven en el aplicativo.
+Fotos en uso:
+  canecas-segregacion-hospital.jpg: pgirasa #1
+  guardian-cortopunzantes.jpg: pgirasa #8
+  almacenamiento-residuos-biologicos.jpg: pgirasa #10
+  vigia-dialogo.jpg: vigia-sst #1
+  fundamentos-senalizacion.jpg: vigia-sst #2
+  fundamentos-portada.jpg: fundamentos-sg-sst #1
+  piso-mojado.jpg: identificacion-peligros #1
+  acto-inseguro-alturas.jpg: identificacion-peligros #7
+  cableado-desordenado.jpg: identificacion-peligros #8
+  registro-evidencia.jpg: investigacion-incidentes #1
+  inspecciones-checklist.jpg: inspecciones-seguridad #1
+  vigia-inspeccion.jpg: inspecciones-seguridad #3
+  riesgo-bio-portada.jpg: riesgo-biologico #1
+  riesgo-bio-simbolo.jpg: riesgo-biologico #2
+  riesgo-bio-guantes.jpg: riesgo-biologico #5
+  emergencias-punto-encuentro.jpg: plan-emergencias #1
+  emergencias-ruta.jpg: plan-emergencias #4
+  emergencias-portada.jpg: plan-emergencias #7
+  actividad-fisica.jpg: estilos-vida-saludables #1
+  estilos-ejercicio.jpg: estilos-vida-saludables #3
+  alimentacion.jpg: estilos-vida-saludables #4
+  pausa-activa.jpg: estilos-vida-saludables #5
+  hidratacion.jpg: estilos-vida-saludables #8
+  plagas-tecnico.jpg: manejo-integrado-plagas #1
+  cucaracha.jpg: manejo-integrado-plagas #9
+  bombillo-led.jpg: ahorro-energia #1
+  energia-medidor.jpg: ahorro-energia #2
+  grifo-goteo.jpg: ahorro-agua #1
+  agua-medidor.jpg: ahorro-agua #2
+  paneles-solares.jpg: huella-carbono #1
+  huella-emisiones.jpg: huella-carbono #2
+  huella-reciclaje.jpg: huella-carbono #9
+  vigia-reunion.jpg: planeacion-sg-sst #1
+  fuego-portada.jpg: teoria-fuego-extintores #1
+  fuego-entrenamiento.jpg: teoria-fuego-extintores #4
+  extintor-pared.jpg: teoria-fuego-extintores #8
+  liderazgo-portada.jpg: liderazgo-sst #1
+  liderazgo-cable-danado.jpg: liderazgo-sst #6
+  botiquin.jpg: brigada-salud #1
+  brigada-salud-rcp.jpg: brigada-salud #2
+  brigada-salud-vendaje.jpg: brigada-salud #6
+  exposicion-portada.jpg: exposicion-riesgo-biologico #1
+  exposicion-jeringa.jpg: exposicion-riesgo-biologico #2
+  exposicion-lavado.jpg: exposicion-riesgo-biologico #6
+  fundamentos-auditoria.jpg: reporte-accidentes-trabajo #1
+  epp-salud.jpg: protocolo-bioseguridad #1
+  protocolo-tapabocas.jpg: protocolo-bioseguridad #2
+  lavado-manos.jpg: protocolo-bioseguridad #4
+  contenedor-agujas.jpg: protocolo-bioseguridad #5
+  protocolo-desinfeccion.jpg: protocolo-bioseguridad #7
+  brigadistas-portada.jpg: conformacion-brigadistas #1
+  brigadistas-entrenamiento.jpg: conformacion-brigadistas #2
+  brigadistas-camilla.jpg: conformacion-brigadistas #6
+  consulta-paciente.jpg: atencion-pacientes #1
+  atencion-recepcion.jpg: atencion-pacientes #2
+  manilla-identificacion.jpg: atencion-pacientes #8
+  entrenamiento-brigada.jpg: capacitacion-brigadistas #1
+  apreton-manos-oficina.jpg: codigo-etica #1
+  enfermera-tension-paciente.jpg: codigo-etica #5
+  portatil-bloqueado.jpg: codigo-etica #8
+  postura-escritorio.jpg: higiene-postural #1
+  ajuste-puesto.jpg: higiene-postural #5
+  toma-muestra-postura.jpg: higiene-postural #9
+  higiene-manos-clinica.jpg: lavado-manos #1
+  gel-alcoholico.jpg: lavado-manos #5
+  manos-chorro-agua.jpg: lavado-manos #7
+  reunion-equipe-salud.jpg: reglamento-interno #1
+  firma-documento.jpg: reglamento-interno #2
+  reloj-marcacion.jpg: reglamento-interno #5
+  enfermera-protegida-epp.jpg: uso-epp #1
+  epp-atencion-primaria.jpg: uso-epp #5
+  colocacion-epp-entrenamiento.jpg: uso-epp #7
+  estiramiento-brazos-sentada.jpg: pausas-activas #1
+  trabajo-computador-escritorio.jpg: pausas-activas #2
+  estiramiento-cuello-sentada.jpg: pausas-activas #7
+OK: 29 capacitaciones válidas.
+[29/10/2026, 10:46:41 a. m.] ✔ "induccion-gestion-humana" se eliminó permanentemente (fotos a la papelera: enfermera-toma-presion.jpg, trabajador-espirometria.jpg, consultorio-registro-computador.jpg).
+[29/10/2026, 10:46:41 a. m.] Validando y compilando…
+Fotos en uso:
+  canecas-segregacion-hospital.jpg: pgirasa #1
+  guardian-cortopunzantes.jpg: pgirasa #8
+  almacenamiento-residuos-biologicos.jpg: pgirasa #10
+  vigia-dialogo.jpg: vigia-sst #1
+  fundamentos-senalizacion.jpg: vigia-sst #2
+  fundamentos-portada.jpg: fundamentos-sg-sst #1
+  piso-mojado.jpg: identificacion-peligros #1
+  acto-inseguro-alturas.jpg: identificacion-peligros #7
+  cableado-desordenado.jpg: identificacion-peligros #8
+  registro-evidencia.jpg: investigacion-incidentes #1
+  inspecciones-checklist.jpg: inspecciones-seguridad #1
+  vigia-inspeccion.jpg: inspecciones-seguridad #3
+  riesgo-bio-portada.jpg: riesgo-biologico #1
+  riesgo-bio-simbolo.jpg: riesgo-biologico #2
+  riesgo-bio-guantes.jpg: riesgo-biologico #5
+  emergencias-punto-encuentro.jpg: plan-emergencias #1
+  emergencias-ruta.jpg: plan-emergencias #4
+  emergencias-portada.jpg: plan-emergencias #7
+  actividad-fisica.jpg: estilos-vida-saludables #1
+  estilos-ejercicio.jpg: estilos-vida-saludables #3
+  alimentacion.jpg: estilos-vida-saludables #4
+  pausa-activa.jpg: estilos-vida-saludables #5
+  hidratacion.jpg: estilos-vida-saludables #8
+  plagas-tecnico.jpg: manejo-integrado-plagas #1
+  cucaracha.jpg: manejo-integrado-plagas #9
+  bombillo-led.jpg: ahorro-energia #1
+  energia-medidor.jpg: ahorro-energia #2
+  grifo-goteo.jpg: ahorro-agua #1
+  agua-medidor.jpg: ahorro-agua #2
+  paneles-solares.jpg: huella-carbono #1
+  huella-emisiones.jpg: huella-carbono #2
+  huella-reciclaje.jpg: huella-carbono #9
+  vigia-reunion.jpg: planeacion-sg-sst #1
+  fuego-portada.jpg: teoria-fuego-extintores #1
+  fuego-entrenamiento.jpg: teoria-fuego-extintores #4
+  extintor-pared.jpg: teoria-fuego-extintores #8
+  liderazgo-portada.jpg: liderazgo-sst #1
+  liderazgo-cable-danado.jpg: liderazgo-sst #6
+  botiquin.jpg: brigada-salud #1
+  brigada-salud-rcp.jpg: brigada-salud #2
+  brigada-salud-vendaje.jpg: brigada-salud #6
+  exposicion-portada.jpg: exposicion-riesgo-biologico #1
+  exposicion-jeringa.jpg: exposicion-riesgo-biologico #2
+  exposicion-lavado.jpg: exposicion-riesgo-biologico #6
+  fundamentos-auditoria.jpg: reporte-accidentes-trabajo #1
+  epp-salud.jpg: protocolo-bioseguridad #1
+  protocolo-tapabocas.jpg: protocolo-bioseguridad #2
+  lavado-manos.jpg: protocolo-bioseguridad #4
+  contenedor-agujas.jpg: protocolo-bioseguridad #5
+  protocolo-desinfeccion.jpg: protocolo-bioseguridad #7
+  brigadistas-portada.jpg: conformacion-brigadistas #1
+  brigadistas-entrenamiento.jpg: conformacion-brigadistas #2
+  brigadistas-camilla.jpg: conformacion-brigadistas #6
+  consulta-paciente.jpg: atencion-pacientes #1
+  atencion-recepcion.jpg: atencion-pacientes #2
+  manilla-identificacion.jpg: atencion-pacientes #8
+  entrenamiento-brigada.jpg: capacitacion-brigadistas #1
+  apreton-manos-oficina.jpg: codigo-etica #1
+  enfermera-tension-paciente.jpg: codigo-etica #5
+  portatil-bloqueado.jpg: codigo-etica #8
+  postura-escritorio.jpg: higiene-postural #1
+  ajuste-puesto.jpg: higiene-postural #5
+  toma-muestra-postura.jpg: higiene-postural #9
+  higiene-manos-clinica.jpg: lavado-manos #1
+  gel-alcoholico.jpg: lavado-manos #5
+  manos-chorro-agua.jpg: lavado-manos #7
+  reunion-equipe-salud.jpg: reglamento-interno #1
+  firma-documento.jpg: reglamento-interno #2
+  reloj-marcacion.jpg: reglamento-interno #5
+  enfermera-protegida-epp.jpg: uso-epp #1
+  epp-atencion-primaria.jpg: uso-epp #5
+  colocacion-epp-entrenamiento.jpg: uso-epp #7
+  estiramiento-brazos-sentada.jpg: pausas-activas #1
+  trabajo-computador-escritorio.jpg: pausas-activas #2
+  estiramiento-cuello-sentada.jpg: pausas-activas #7
+OK: 29 capacitaciones válidas.
+
+> capacitaciones-sanithelp@1.0.0 build
+> npm run build --prefix client
+
+
+> sanithelp-client@1.0.0 build
+> vite build
+
+[36mvite v6.4.5 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 290 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                                 [39m[1m[2m  0.78 kB[22m[1m[22m[2m │ gzip:   0.43 kB[22m
+[2mdist/[22m[32massets/logo_sanithelp-DN5M4jav.png         [39m[1m[2m 21.12 kB[22m[1m[22m
+[2mdist/[22m[32massets/icono_sanithelp-CVN97P9g.png        [39m[1m[2m 50.30 kB[22m[1m[22m
+[2mdist/[22m[35massets/index-pfXkXNJE.css                  [39m[1m[2m 39.08 kB[22m[1m[22m[2m │ gzip:   8.51 kB[22m
+[2mdist/[22m[36massets/purify.es-BwoZCkIS.js               [39m[1m[2m 22.03 kB[22m[1m[22m[2m │ gzip:   8.77 kB[22m
+[2mdist/[22m[36massets/jspdf.plugin.autotable-DCKIPphH.js  [39m[1m[2m 39.68 kB[22m[1m[22m[2m │ gzip:  12.81 kB[22m
+[2mdist/[22m[36massets/index.es-CjNnmp1C.js                [39m[1m[2m159.78 kB[22m[1m[22m[2m │ gzip:  53.56 kB[22m
+[2mdist/[22m[36massets/html2canvas.esm-QH1iLAAe.js         [39m[1m[2m202.38 kB[22m[1m[22m[2m │ gzip:  48.04 kB[22m
+[2mdist/[22m[36massets/jspdf.es.min-CexkxvHd.js            [39m[1m[2m358.17 kB[22m[1m[22m[2m │ gzip: 118.09 kB[22m
+[2mdist/[22m[36massets/index-BZ4k2Q1o.js                   [39m[1m[33m547.35 kB[39m[22m[2m │ gzip: 167.21 kB[22m
+[33m
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+[32m✓ built in 13.32s[39m
+[29/10/2026, 10:47:02 a. m.] Subiendo a Vercel (producción)…
+Vercel CLI 59.26.0 (Node.js 24.14.0)
+Deploying capacitaciones-sanithelp
+  Inspect         https://vercel.com/ravaloscarivan-7847s-projects/capacitaciones-sanithelp/DQEUngFQxWeZ4VyHA1EeQxc7v4T8
+  Production      https://capacitaciones-sanithelp-k86eamoc5.vercel.app
+https://capacitaciones-sanithelp-k86eamoc5.vercel.appBuilding…
+Building…
+Running build in Washington, D.C., USA (East) – iad1
+Build machine configuration: 2 cores, 8 GB
+Retrieving list of deployment files...
+Downloading 134 deployment files...
+Restored build cache from previous deployment (FaNooxe9wuB6kKStoDkreLLogUxR)
+Running "vercel build"
+Vercel CLI 65.4.0
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Running "install" command: `npm install && npm install --prefix client`...
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+up to date, audited 95 packages in 790ms
+23 packages are looking for funding
+run `npm fund` for details
+found 0 vulnerabilities
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+up to date, audited 92 packages in 1s
+10 packages are looking for funding
+run `npm fund` for details
+5 vulnerabilities (2 moderate, 2 high, 1 critical)
+To address all issues (including breaking changes), run:
+npm audit fix --force
+Run `npm audit` for details.
+npm warn install-scripts 2 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   core-js@3.51.0 (postinstall: node -e "try{require('./postinstall')}catch(e){}")
+npm warn install-scripts   esbuild@0.25.12 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+> capacitaciones-sanithelp@1.0.0 build
+> npm run build --prefix client
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+> sanithelp-client@1.0.0 build
+> vite build
+vite v6.4.5 building for production...
+transforming...
+✓ 290 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                   0.78 kB │ gzip:   0.43 kB
+dist/assets/logo_sanithelp-DN5M4jav.png          21.12 kB
+dist/assets/icono_sanithelp-CVN97P9g.png         50.30 kB
+dist/assets/index-pfXkXNJE.css                   39.08 kB │ gzip:   8.51 kB
+dist/assets/purify.es-BwoZCkIS.js                22.03 kB │ gzip:   8.77 kB
+dist/assets/jspdf.plugin.autotable-DCKIPphH.js   39.68 kB │ gzip:  12.81 kB
+dist/assets/index.es-CjNnmp1C.js                159.78 kB │ gzip:  53.56 kB
+dist/assets/html2canvas.esm-QH1iLAAe.js         202.38 kB │ gzip:  48.04 kB
+dist/assets/jspdf.es.min-CexkxvHd.js            358.17 kB │ gzip: 118.09 kB
+dist/assets/index-BZ4k2Q1o.js                   547.35 kB │ gzip: 167.21 kB
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 4.22s
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Installing dependencies...
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+up to date in 422ms
+23 packages are looking for funding
+run `npm fund` for details
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Build Completed in /vercel/output [11s]
+Deploying outputs...
+[2K[1A[2K[G  Production      https://capacitaciones-sanithelp-k86eamoc5.vercel.app
+Completing…
+▲ Aliased         https://capacitaciones-sanithelp.vercel.app
+
+✓ Ready in 20s
+
+Next steps:
+- Check the deployment response:
+  vercel curl https://capacitaciones-sanithelp-k86eamoc5.vercel.app
+- View build logs:
+  vercel inspect capacitaciones-sanithelp-k86eamoc5.vercel.app --logs
+- Create a new deployment from the same source:
+  vercel redeploy capacitaciones-sanithelp-k86eamoc5.vercel.app
+[29/10/2026, 10:47:25 a. m.] ✔ Publicado. Las capacitaciones nuevas ya se ven en el aplicativo.
+[29/10/2026, 1:50:20 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 1:56:21 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 2:02:29 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 2:02:30 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 2:23:46 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 2:30:33 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[29/10/2026, 2:47:41 p. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+[29/10/2026, 2:51:53 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 2:51:53 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 2:52:42 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 2:53:53 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 2:59:38 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 3:00:37 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 3:00:48 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 3:17:38 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 3:17:39 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 3:35:39 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 3:35:40 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 3:53:39 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 3:53:40 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 4:05:39 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 4:05:40 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 4:10:40 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 4:11:40 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 4:29:38 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 4:29:39 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 4:35:38 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 4:35:39 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 4:59:39 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[29/10/2026, 4:59:39 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[30/10/2026, 8:25:05 a. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+[30/10/2026, 8:48:15 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 8:48:15 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 8:50:15 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 8:50:15 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 9:18:15 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 9:18:15 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 9:36:16 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 9:36:16 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 9:36:59 a. m.] Convirtiendo "Induccion Seguridad Salud Trabajo.pptx" (fecha 2026-10-29)…
+Creé la capacitación **«Inducción en Seguridad y Salud en el Trabajo»** (id `induccion-sst`) con 16 diapositivas y sus evaluaciones. `node scripts/validar-capacitaciones.js` respondió **OK** (30 capacitaciones válidas). Como indicaban las instrucciones, no ejecuté el build ni `vercel`.
+
+- **No es un duplicado:** en el aplicativo ya existen «Fundamentos del SG-SST» y otros temas de SST, pero ninguno es una inducción. No hay ninguna retirada.
+- **Contenido:** incluye las 4 diapositivas del original: la cultura preventiva (Prevenir, Reportar, Cumplir, Actuar), qué integra el SG-SST, las responsabilidades del colaborador y la actuación ante un riesgo con el compromiso final. Agregué material de apoyo:
+  - definiciones según el Decreto 1072 de 2015, la Resolución 0312 de 2019 y la Ley 1562 de 2012;
+  - el ciclo PHVA;
+  - los peligros de una IPS de consulta y toma de muestras;
+  - la diferencia entre acto inseguro y condición insegura;
+  - cómo reportar;
+  - qué hacer ante un accidente de trabajo, incluido el reporte a la ARL dentro de dos días hábiles (Resolución 156 de 2005);
+  - los derechos del trabajador;
+  - buenas prácticas y errores frecuentes;
+  - un caso práctico «¿Qué haría usted?».
+- **Sin ponente ni duración:** el documento no dice quién la dicta ni cuánto dura, así que omití esos datos.
+- **Fotos:** las 3 vienen del banco de fotos y las revisé una por una. Ninguna se repite.
+  - En la portada, una enfermera con careta, tapabocas, delantal y guantes en un consultorio.
+  - En «Cómo reportar», un aviso bilingüe de «Cuidado, piso mojado».
+  - En «Actuación ante una situación de riesgo», una señal verde de ruta de evacuación.
+- **Evaluaciones:** en `lib/evaluacionesImportadas.js` quedaron 5 preguntas de pre-test y 5 distintas de post-test, con la respuesta correcta en posiciones variadas.
+
+El resultado quedó en `scripts/.trabajo/resultado.json` con estado `creada`.
+Fotos en uso:
+  canecas-segregacion-hospital.jpg: pgirasa #1
+  guardian-cortopunzantes.jpg: pgirasa #8
+  almacenamiento-residuos-biologicos.jpg: pgirasa #10
+  vigia-dialogo.jpg: vigia-sst #1
+  fundamentos-senalizacion.jpg: vigia-sst #2
+  fundamentos-portada.jpg: fundamentos-sg-sst #1
+  piso-mojado.jpg: identificacion-peligros #1
+  acto-inseguro-alturas.jpg: identificacion-peligros #7
+  cableado-desordenado.jpg: identificacion-peligros #8
+  registro-evidencia.jpg: investigacion-incidentes #1
+  inspecciones-checklist.jpg: inspecciones-seguridad #1
+  vigia-inspeccion.jpg: inspecciones-seguridad #3
+  riesgo-bio-portada.jpg: riesgo-biologico #1
+  riesgo-bio-simbolo.jpg: riesgo-biologico #2
+  riesgo-bio-guantes.jpg: riesgo-biologico #5
+  emergencias-punto-encuentro.jpg: plan-emergencias #1
+  emergencias-ruta.jpg: plan-emergencias #4
+  emergencias-portada.jpg: plan-emergencias #7
+  actividad-fisica.jpg: estilos-vida-saludables #1
+  estilos-ejercicio.jpg: estilos-vida-saludables #3
+  alimentacion.jpg: estilos-vida-saludables #4
+  pausa-activa.jpg: estilos-vida-saludables #5
+  hidratacion.jpg: estilos-vida-saludables #8
+  plagas-tecnico.jpg: manejo-integrado-plagas #1
+  cucaracha.jpg: manejo-integrado-plagas #9
+  bombillo-led.jpg: ahorro-energia #1
+  energia-medidor.jpg: ahorro-energia #2
+  grifo-goteo.jpg: ahorro-agua #1
+  agua-medidor.jpg: ahorro-agua #2
+  paneles-solares.jpg: huella-carbono #1
+  huella-emisiones.jpg: huella-carbono #2
+  huella-reciclaje.jpg: huella-carbono #9
+  vigia-reunion.jpg: planeacion-sg-sst #1
+  fuego-portada.jpg: teoria-fuego-extintores #1
+  fuego-entrenamiento.jpg: teoria-fuego-extintores #4
+  extintor-pared.jpg: teoria-fuego-extintores #8
+  liderazgo-portada.jpg: liderazgo-sst #1
+  liderazgo-cable-danado.jpg: liderazgo-sst #6
+  botiquin.jpg: brigada-salud #1
+  brigada-salud-rcp.jpg: brigada-salud #2
+  brigada-salud-vendaje.jpg: brigada-salud #6
+  exposicion-portada.jpg: exposicion-riesgo-biologico #1
+  exposicion-jeringa.jpg: exposicion-riesgo-biologico #2
+  exposicion-lavado.jpg: exposicion-riesgo-biologico #6
+  fundamentos-auditoria.jpg: reporte-accidentes-trabajo #1
+  epp-salud.jpg: protocolo-bioseguridad #1
+  protocolo-tapabocas.jpg: protocolo-bioseguridad #2
+  lavado-manos.jpg: protocolo-bioseguridad #4
+  contenedor-agujas.jpg: protocolo-bioseguridad #5
+  protocolo-desinfeccion.jpg: protocolo-bioseguridad #7
+  brigadistas-portada.jpg: conformacion-brigadistas #1
+  brigadistas-entrenamiento.jpg: conformacion-brigadistas #2
+  brigadistas-camilla.jpg: conformacion-brigadistas #6
+  consulta-paciente.jpg: atencion-pacientes #1
+  atencion-recepcion.jpg: atencion-pacientes #2
+  manilla-identificacion.jpg: atencion-pacientes #8
+  entrenamiento-brigada.jpg: capacitacion-brigadistas #1
+  apreton-manos-oficina.jpg: codigo-etica #1
+  enfermera-tension-paciente.jpg: codigo-etica #5
+  portatil-bloqueado.jpg: codigo-etica #8
+  postura-escritorio.jpg: higiene-postural #1
+  ajuste-puesto.jpg: higiene-postural #5
+  toma-muestra-postura.jpg: higiene-postural #9
+  higiene-manos-clinica.jpg: lavado-manos #1
+  gel-alcoholico.jpg: lavado-manos #5
+  manos-chorro-agua.jpg: lavado-manos #7
+  reunion-equipe-salud.jpg: reglamento-interno #1
+  firma-documento.jpg: reglamento-interno #2
+  reloj-marcacion.jpg: reglamento-interno #5
+  enfermera-protegida-epp.jpg: uso-epp #1
+  epp-atencion-primaria.jpg: uso-epp #5
+  colocacion-epp-entrenamiento.jpg: uso-epp #7
+  estiramiento-brazos-sentada.jpg: pausas-activas #1
+  trabajo-computador-escritorio.jpg: pausas-activas #2
+  estiramiento-cuello-sentada.jpg: pausas-activas #7
+  enfermera-consulta-epp.jpg: induccion-sst #1
+  aviso-piso-mojado-bilingue.jpg: induccion-sst #9
+  senal-ruta-evacuacion-hospital.jpg: induccion-sst #11
+OK: 30 capacitaciones válidas.
+[30/10/2026, 9:42:53 a. m.] ✔ "Inducción en Seguridad y Salud en el Trabajo" creada (16 diapositivas, id induccion-sst).
+[30/10/2026, 9:42:53 a. m.] Validando y compilando…
+Fotos en uso:
+  canecas-segregacion-hospital.jpg: pgirasa #1
+  guardian-cortopunzantes.jpg: pgirasa #8
+  almacenamiento-residuos-biologicos.jpg: pgirasa #10
+  vigia-dialogo.jpg: vigia-sst #1
+  fundamentos-senalizacion.jpg: vigia-sst #2
+  fundamentos-portada.jpg: fundamentos-sg-sst #1
+  piso-mojado.jpg: identificacion-peligros #1
+  acto-inseguro-alturas.jpg: identificacion-peligros #7
+  cableado-desordenado.jpg: identificacion-peligros #8
+  registro-evidencia.jpg: investigacion-incidentes #1
+  inspecciones-checklist.jpg: inspecciones-seguridad #1
+  vigia-inspeccion.jpg: inspecciones-seguridad #3
+  riesgo-bio-portada.jpg: riesgo-biologico #1
+  riesgo-bio-simbolo.jpg: riesgo-biologico #2
+  riesgo-bio-guantes.jpg: riesgo-biologico #5
+  emergencias-punto-encuentro.jpg: plan-emergencias #1
+  emergencias-ruta.jpg: plan-emergencias #4
+  emergencias-portada.jpg: plan-emergencias #7
+  actividad-fisica.jpg: estilos-vida-saludables #1
+  estilos-ejercicio.jpg: estilos-vida-saludables #3
+  alimentacion.jpg: estilos-vida-saludables #4
+  pausa-activa.jpg: estilos-vida-saludables #5
+  hidratacion.jpg: estilos-vida-saludables #8
+  plagas-tecnico.jpg: manejo-integrado-plagas #1
+  cucaracha.jpg: manejo-integrado-plagas #9
+  bombillo-led.jpg: ahorro-energia #1
+  energia-medidor.jpg: ahorro-energia #2
+  grifo-goteo.jpg: ahorro-agua #1
+  agua-medidor.jpg: ahorro-agua #2
+  paneles-solares.jpg: huella-carbono #1
+  huella-emisiones.jpg: huella-carbono #2
+  huella-reciclaje.jpg: huella-carbono #9
+  vigia-reunion.jpg: planeacion-sg-sst #1
+  fuego-portada.jpg: teoria-fuego-extintores #1
+  fuego-entrenamiento.jpg: teoria-fuego-extintores #4
+  extintor-pared.jpg: teoria-fuego-extintores #8
+  liderazgo-portada.jpg: liderazgo-sst #1
+  liderazgo-cable-danado.jpg: liderazgo-sst #6
+  botiquin.jpg: brigada-salud #1
+  brigada-salud-rcp.jpg: brigada-salud #2
+  brigada-salud-vendaje.jpg: brigada-salud #6
+  exposicion-portada.jpg: exposicion-riesgo-biologico #1
+  exposicion-jeringa.jpg: exposicion-riesgo-biologico #2
+  exposicion-lavado.jpg: exposicion-riesgo-biologico #6
+  fundamentos-auditoria.jpg: reporte-accidentes-trabajo #1
+  epp-salud.jpg: protocolo-bioseguridad #1
+  protocolo-tapabocas.jpg: protocolo-bioseguridad #2
+  lavado-manos.jpg: protocolo-bioseguridad #4
+  contenedor-agujas.jpg: protocolo-bioseguridad #5
+  protocolo-desinfeccion.jpg: protocolo-bioseguridad #7
+  brigadistas-portada.jpg: conformacion-brigadistas #1
+  brigadistas-entrenamiento.jpg: conformacion-brigadistas #2
+  brigadistas-camilla.jpg: conformacion-brigadistas #6
+  consulta-paciente.jpg: atencion-pacientes #1
+  atencion-recepcion.jpg: atencion-pacientes #2
+  manilla-identificacion.jpg: atencion-pacientes #8
+  entrenamiento-brigada.jpg: capacitacion-brigadistas #1
+  apreton-manos-oficina.jpg: codigo-etica #1
+  enfermera-tension-paciente.jpg: codigo-etica #5
+  portatil-bloqueado.jpg: codigo-etica #8
+  postura-escritorio.jpg: higiene-postural #1
+  ajuste-puesto.jpg: higiene-postural #5
+  toma-muestra-postura.jpg: higiene-postural #9
+  higiene-manos-clinica.jpg: lavado-manos #1
+  gel-alcoholico.jpg: lavado-manos #5
+  manos-chorro-agua.jpg: lavado-manos #7
+  reunion-equipe-salud.jpg: reglamento-interno #1
+  firma-documento.jpg: reglamento-interno #2
+  reloj-marcacion.jpg: reglamento-interno #5
+  enfermera-protegida-epp.jpg: uso-epp #1
+  epp-atencion-primaria.jpg: uso-epp #5
+  colocacion-epp-entrenamiento.jpg: uso-epp #7
+  estiramiento-brazos-sentada.jpg: pausas-activas #1
+  trabajo-computador-escritorio.jpg: pausas-activas #2
+  estiramiento-cuello-sentada.jpg: pausas-activas #7
+  enfermera-consulta-epp.jpg: induccion-sst #1
+  aviso-piso-mojado-bilingue.jpg: induccion-sst #9
+  senal-ruta-evacuacion-hospital.jpg: induccion-sst #11
+OK: 30 capacitaciones válidas.
+
+> capacitaciones-sanithelp@1.0.0 build
+> npm run build --prefix client
+
+
+> sanithelp-client@1.0.0 build
+> vite build
+
+[36mvite v6.4.5 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 290 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                                 [39m[1m[2m  0.78 kB[22m[1m[22m[2m │ gzip:   0.43 kB[22m
+[2mdist/[22m[32massets/logo_sanithelp-DN5M4jav.png         [39m[1m[2m 21.12 kB[22m[1m[22m
+[2mdist/[22m[32massets/icono_sanithelp-CVN97P9g.png        [39m[1m[2m 50.30 kB[22m[1m[22m
+[2mdist/[22m[35massets/index-pfXkXNJE.css                  [39m[1m[2m 39.08 kB[22m[1m[22m[2m │ gzip:   8.51 kB[22m
+[2mdist/[22m[36massets/purify.es-BwoZCkIS.js               [39m[1m[2m 22.03 kB[22m[1m[22m[2m │ gzip:   8.77 kB[22m
+[2mdist/[22m[36massets/jspdf.plugin.autotable-0XhhjLpp.js  [39m[1m[2m 39.68 kB[22m[1m[22m[2m │ gzip:  12.81 kB[22m
+[2mdist/[22m[36massets/index.es-CZsdPK_f.js                [39m[1m[2m159.78 kB[22m[1m[22m[2m │ gzip:  53.56 kB[22m
+[2mdist/[22m[36massets/html2canvas.esm-QH1iLAAe.js         [39m[1m[2m202.38 kB[22m[1m[22m[2m │ gzip:  48.04 kB[22m
+[2mdist/[22m[36massets/jspdf.es.min-DJxaSD6U.js            [39m[1m[2m358.17 kB[22m[1m[22m[2m │ gzip: 118.09 kB[22m
+[2mdist/[22m[36massets/index-D_ZJ-DRp.js                   [39m[1m[33m561.85 kB[39m[22m[2m │ gzip: 170.86 kB[22m
+[33m
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+[32m✓ built in 8.84s[39m
+[30/10/2026, 9:43:16 a. m.] Subiendo a Vercel (producción)…
+Vercel CLI 59.26.0 (Node.js 24.14.0)
+Deploying capacitaciones-sanithelp
+Error: Not authorized
+Contact Support: https://vercel.link/help
+[30/10/2026, 9:43:29 a. m.] Falló la subida a Vercel; se reintentará.
+[30/10/2026, 9:43:32 a. m.] Validando y compilando…
+Fotos en uso:
+  canecas-segregacion-hospital.jpg: pgirasa #1
+  guardian-cortopunzantes.jpg: pgirasa #8
+  almacenamiento-residuos-biologicos.jpg: pgirasa #10
+  vigia-dialogo.jpg: vigia-sst #1
+  fundamentos-senalizacion.jpg: vigia-sst #2
+  fundamentos-portada.jpg: fundamentos-sg-sst #1
+  piso-mojado.jpg: identificacion-peligros #1
+  acto-inseguro-alturas.jpg: identificacion-peligros #7
+  cableado-desordenado.jpg: identificacion-peligros #8
+  registro-evidencia.jpg: investigacion-incidentes #1
+  inspecciones-checklist.jpg: inspecciones-seguridad #1
+  vigia-inspeccion.jpg: inspecciones-seguridad #3
+  riesgo-bio-portada.jpg: riesgo-biologico #1
+  riesgo-bio-simbolo.jpg: riesgo-biologico #2
+  riesgo-bio-guantes.jpg: riesgo-biologico #5
+  emergencias-punto-encuentro.jpg: plan-emergencias #1
+  emergencias-ruta.jpg: plan-emergencias #4
+  emergencias-portada.jpg: plan-emergencias #7
+  actividad-fisica.jpg: estilos-vida-saludables #1
+  estilos-ejercicio.jpg: estilos-vida-saludables #3
+  alimentacion.jpg: estilos-vida-saludables #4
+  pausa-activa.jpg: estilos-vida-saludables #5
+  hidratacion.jpg: estilos-vida-saludables #8
+  plagas-tecnico.jpg: manejo-integrado-plagas #1
+  cucaracha.jpg: manejo-integrado-plagas #9
+  bombillo-led.jpg: ahorro-energia #1
+  energia-medidor.jpg: ahorro-energia #2
+  grifo-goteo.jpg: ahorro-agua #1
+  agua-medidor.jpg: ahorro-agua #2
+  paneles-solares.jpg: huella-carbono #1
+  huella-emisiones.jpg: huella-carbono #2
+  huella-reciclaje.jpg: huella-carbono #9
+  vigia-reunion.jpg: planeacion-sg-sst #1
+  fuego-portada.jpg: teoria-fuego-extintores #1
+  fuego-entrenamiento.jpg: teoria-fuego-extintores #4
+  extintor-pared.jpg: teoria-fuego-extintores #8
+  liderazgo-portada.jpg: liderazgo-sst #1
+  liderazgo-cable-danado.jpg: liderazgo-sst #6
+  botiquin.jpg: brigada-salud #1
+  brigada-salud-rcp.jpg: brigada-salud #2
+  brigada-salud-vendaje.jpg: brigada-salud #6
+  exposicion-portada.jpg: exposicion-riesgo-biologico #1
+  exposicion-jeringa.jpg: exposicion-riesgo-biologico #2
+  exposicion-lavado.jpg: exposicion-riesgo-biologico #6
+  fundamentos-auditoria.jpg: reporte-accidentes-trabajo #1
+  epp-salud.jpg: protocolo-bioseguridad #1
+  protocolo-tapabocas.jpg: protocolo-bioseguridad #2
+  lavado-manos.jpg: protocolo-bioseguridad #4
+  contenedor-agujas.jpg: protocolo-bioseguridad #5
+  protocolo-desinfeccion.jpg: protocolo-bioseguridad #7
+  brigadistas-portada.jpg: conformacion-brigadistas #1
+  brigadistas-entrenamiento.jpg: conformacion-brigadistas #2
+  brigadistas-camilla.jpg: conformacion-brigadistas #6
+  consulta-paciente.jpg: atencion-pacientes #1
+  atencion-recepcion.jpg: atencion-pacientes #2
+  manilla-identificacion.jpg: atencion-pacientes #8
+  entrenamiento-brigada.jpg: capacitacion-brigadistas #1
+  apreton-manos-oficina.jpg: codigo-etica #1
+  enfermera-tension-paciente.jpg: codigo-etica #5
+  portatil-bloqueado.jpg: codigo-etica #8
+  postura-escritorio.jpg: higiene-postural #1
+  ajuste-puesto.jpg: higiene-postural #5
+  toma-muestra-postura.jpg: higiene-postural #9
+  higiene-manos-clinica.jpg: lavado-manos #1
+  gel-alcoholico.jpg: lavado-manos #5
+  manos-chorro-agua.jpg: lavado-manos #7
+  reunion-equipe-salud.jpg: reglamento-interno #1
+  firma-documento.jpg: reglamento-interno #2
+  reloj-marcacion.jpg: reglamento-interno #5
+  enfermera-protegida-epp.jpg: uso-epp #1
+  epp-atencion-primaria.jpg: uso-epp #5
+  colocacion-epp-entrenamiento.jpg: uso-epp #7
+  estiramiento-brazos-sentada.jpg: pausas-activas #1
+  trabajo-computador-escritorio.jpg: pausas-activas #2
+  estiramiento-cuello-sentada.jpg: pausas-activas #7
+  enfermera-consulta-epp.jpg: induccion-sst #1
+  aviso-piso-mojado-bilingue.jpg: induccion-sst #9
+  senal-ruta-evacuacion-hospital.jpg: induccion-sst #11
+OK: 30 capacitaciones válidas.
+
+> capacitaciones-sanithelp@1.0.0 build
+> npm run build --prefix client
+
+
+> sanithelp-client@1.0.0 build
+> vite build
+
+[36mvite v6.4.5 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 290 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                                 [39m[1m[2m  0.78 kB[22m[1m[22m[2m │ gzip:   0.43 kB[22m
+[2mdist/[22m[32massets/logo_sanithelp-DN5M4jav.png         [39m[1m[2m 21.12 kB[22m[1m[22m
+[2mdist/[22m[32massets/icono_sanithelp-CVN97P9g.png        [39m[1m[2m 50.30 kB[22m[1m[22m
+[2mdist/[22m[35massets/index-pfXkXNJE.css                  [39m[1m[2m 39.08 kB[22m[1m[22m[2m │ gzip:   8.51 kB[22m
+[2mdist/[22m[36massets/purify.es-BwoZCkIS.js               [39m[1m[2m 22.03 kB[22m[1m[22m[2m │ gzip:   8.77 kB[22m
+[2mdist/[22m[36massets/jspdf.plugin.autotable-0XhhjLpp.js  [39m[1m[2m 39.68 kB[22m[1m[22m[2m │ gzip:  12.81 kB[22m
+[2mdist/[22m[36massets/index.es-CZsdPK_f.js                [39m[1m[2m159.78 kB[22m[1m[22m[2m │ gzip:  53.56 kB[22m
+[2mdist/[22m[36massets/html2canvas.esm-QH1iLAAe.js         [39m[1m[2m202.38 kB[22m[1m[22m[2m │ gzip:  48.04 kB[22m
+[2mdist/[22m[36massets/jspdf.es.min-DJxaSD6U.js            [39m[1m[2m358.17 kB[22m[1m[22m[2m │ gzip: 118.09 kB[22m
+[2mdist/[22m[36massets/index-D_ZJ-DRp.js                   [39m[1m[33m561.85 kB[39m[22m[2m │ gzip: 170.86 kB[22m
+[33m
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+[32m✓ built in 8.87s[39m
+[30/10/2026, 9:43:45 a. m.] Subiendo a Vercel (producción)…
+Vercel CLI 59.26.0 (Node.js 24.14.0)
+Deploying capacitaciones-sanithelp
+Uploading [--------------------] (0.0B/767.7KB)
+Uploading [=====---------------] (202.4KB/767.7KB)
+Uploading [==========----------] (394.4KB/767.7KB)
+Uploading [===============-----] (586.4KB/767.7KB)
+Uploading [====================] (767.7KB/767.7KB)
+  Inspect         https://vercel.com/ravaloscarivan-7847s-projects/capacitaciones-sanithelp/7xZwXVVxQsm6veKVFbmXjXGgpDPo
+  Production      https://capacitaciones-sanithelp-7fyrqgrq0.vercel.app
+https://capacitaciones-sanithelp-7fyrqgrq0.vercel.appBuilding…
+Running build in Washington, D.C., USA (East) – iad1
+Build machine configuration: 2 cores, 8 GB
+Retrieving list of deployment files...
+Retrieving list of deployment files...
+Downloading 137 deployment files...
+Skipping build cache since Node.js version changed from "24.x" to "26.x"
+Running "vercel build"
+Vercel CLI 65.4.0
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Running "install" command: `npm install && npm install --prefix client`...
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+added 94 packages, and audited 95 packages in 3s
+23 packages are looking for funding
+run `npm fund` for details
+found 0 vulnerabilities
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+added 91 packages, and audited 92 packages in 5s
+10 packages are looking for funding
+run `npm fund` for details
+5 vulnerabilities (2 moderate, 2 high, 1 critical)
+To address all issues (including breaking changes), run:
+npm audit fix --force
+Run `npm audit` for details.
+npm warn install-scripts 2 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   core-js@3.51.0 (postinstall: node -e "try{require('./postinstall')}catch(e){}")
+npm warn install-scripts   esbuild@0.25.12 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+> capacitaciones-sanithelp@1.0.0 build
+> npm run build --prefix client
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+> sanithelp-client@1.0.0 build
+> vite build
+vite v6.4.5 building for production...
+transforming...
+✓ 290 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                   0.78 kB │ gzip:   0.43 kB
+dist/assets/logo_sanithelp-DN5M4jav.png          21.12 kB
+dist/assets/icono_sanithelp-CVN97P9g.png         50.30 kB
+dist/assets/index-pfXkXNJE.css                   39.08 kB │ gzip:   8.51 kB
+dist/assets/purify.es-BwoZCkIS.js                22.03 kB │ gzip:   8.77 kB
+dist/assets/jspdf.plugin.autotable-0XhhjLpp.js   39.68 kB │ gzip:  12.81 kB
+dist/assets/index.es-CZsdPK_f.js                159.78 kB │ gzip:  53.56 kB
+dist/assets/html2canvas.esm-QH1iLAAe.js         202.38 kB │ gzip:  48.04 kB
+dist/assets/jspdf.es.min-DJxaSD6U.js            358.17 kB │ gzip: 118.09 kB
+dist/assets/index-D_ZJ-DRp.js                   561.85 kB │ gzip: 170.86 kB
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 5.84s
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Installing dependencies...
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+up to date in 482ms
+23 packages are looking for funding
+run `npm fund` for details
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Build Completed in /vercel/output [21s]
+Deploying outputs...
+[2K[1A[2K[G  Production      https://capacitaciones-sanithelp-7fyrqgrq0.vercel.app
+Completing…
+▲ Aliased         https://capacitaciones-sanithelp.vercel.app
+
+✓ Ready in 32s
+
+Next steps:
+- Check the deployment response:
+  vercel curl https://capacitaciones-sanithelp-7fyrqgrq0.vercel.app
+- View build logs:
+  vercel inspect capacitaciones-sanithelp-7fyrqgrq0.vercel.app --logs
+- Create a new deployment from the same source:
+  vercel redeploy capacitaciones-sanithelp-7fyrqgrq0.vercel.app
+[30/10/2026, 9:44:19 a. m.] ✔ Publicado. Las capacitaciones nuevas ya se ven en el aplicativo.
+[30/10/2026, 9:48:17 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 9:48:17 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 9:54:17 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 9:54:18 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 10:30:19 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 10:30:22 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 10:35:49 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 10:35:53 a. m.] Convirtiendo "Induccion Reinduccion SST 2026.pptx" (fecha 2026-10-30)…
+Agregué la capacitación **«Inducción y reinducción en Seguridad y Salud en el Trabajo 2026»** (id `induccion-reinduccion-sst-2026`), con 15 diapositivas y fecha 2026-10-30. El validador dice «OK: 31 capacitaciones válidas».
+
+- **¿Duplicada?** Ya había una «Inducción en SST» (`induccion-sst`), pero sale de otro archivo, `Induccion Seguridad Salud Trabajo.pptx`, que sigue en la carpeta. Este documento tiene contenido propio (reinducción, tabla de peligros con sus controles, colores de residuos, línea 123, convivencia laboral), así que la creé como una capacitación aparte.
+- **Contenido:** incluye todo lo del documento original. Agregué apoyo con normas que conozco con certeza: Decreto 1072/2015, Ley 1562/2012, Resolución 156/2005 (reporte en 2 días hábiles), Resolución 1401/2007 (investigación en 15 días), Resolución 2184/2019 (colores de canecas) y los 5 momentos de la OMS. También hay una diapositiva de buenas prácticas y errores frecuentes, y el caso práctico «¿Qué haría usted?».
+- **Datos generales:** la duración es de 60 minutos, como dice el documento. No puse facilitador porque el documento da el nombre (Heisa Buelvas Luna) pero no su cargo. El nombre sí aparece en la portada.
+- **Fotos (3, ninguna repetida):**
+  - Portada: un entrenamiento de personal de salud con elementos de protección personal en una sala clínica.
+  - Bioseguridad: una toma de muestra de sangre con guantes y aguja de seguridad.
+  - Emergencias: trabajadores evacuando durante un simulacro de sismo. Es la menos ajustada de las tres: es en un centro comercial, no en un entorno de salud, pero no encontré nada mejor.
+  - Descarté dos fotos de botiquín: una tenía texto en noruego con otros números de emergencia y la otra no correspondía bien al tema.
+- **Evaluaciones:** 5 preguntas de pre-test y 5 distintas de post-test en `lib/evaluacionesImportadas.js`, con la respuesta correcta en distintas posiciones.
+- **Resultado:** quedó en `scripts/.trabajo/resultado.json` con estado «creada».
+
+Siguiendo las instrucciones de esta tarea, no ejecuté el build ni `vercel`: el vigilante se encarga de publicar.
+Fotos en uso:
+  canecas-segregacion-hospital.jpg: pgirasa #1
+  guardian-cortopunzantes.jpg: pgirasa #8
+  almacenamiento-residuos-biologicos.jpg: pgirasa #10
+  vigia-dialogo.jpg: vigia-sst #1
+  fundamentos-senalizacion.jpg: vigia-sst #2
+  fundamentos-portada.jpg: fundamentos-sg-sst #1
+  piso-mojado.jpg: identificacion-peligros #1
+  acto-inseguro-alturas.jpg: identificacion-peligros #7
+  cableado-desordenado.jpg: identificacion-peligros #8
+  registro-evidencia.jpg: investigacion-incidentes #1
+  inspecciones-checklist.jpg: inspecciones-seguridad #1
+  vigia-inspeccion.jpg: inspecciones-seguridad #3
+  riesgo-bio-portada.jpg: riesgo-biologico #1
+  riesgo-bio-simbolo.jpg: riesgo-biologico #2
+  riesgo-bio-guantes.jpg: riesgo-biologico #5
+  emergencias-punto-encuentro.jpg: plan-emergencias #1
+  emergencias-ruta.jpg: plan-emergencias #4
+  emergencias-portada.jpg: plan-emergencias #7
+  actividad-fisica.jpg: estilos-vida-saludables #1
+  estilos-ejercicio.jpg: estilos-vida-saludables #3
+  alimentacion.jpg: estilos-vida-saludables #4
+  pausa-activa.jpg: estilos-vida-saludables #5
+  hidratacion.jpg: estilos-vida-saludables #8
+  plagas-tecnico.jpg: manejo-integrado-plagas #1
+  cucaracha.jpg: manejo-integrado-plagas #9
+  bombillo-led.jpg: ahorro-energia #1
+  energia-medidor.jpg: ahorro-energia #2
+  grifo-goteo.jpg: ahorro-agua #1
+  agua-medidor.jpg: ahorro-agua #2
+  paneles-solares.jpg: huella-carbono #1
+  huella-emisiones.jpg: huella-carbono #2
+  huella-reciclaje.jpg: huella-carbono #9
+  reunion-planeacion-equipo.jpg: planeacion-sg-sst #1
+  fuego-portada.jpg: teoria-fuego-extintores #1
+  fuego-entrenamiento.jpg: teoria-fuego-extintores #4
+  extintor-pared.jpg: teoria-fuego-extintores #8
+  liderazgo-portada.jpg: liderazgo-sst #1
+  cable-forro-roto.jpg: liderazgo-sst #6
+  botiquin-maletin.jpg: brigada-salud #1
+  brigada-salud-rcp.jpg: brigada-salud #2
+  brigadistas-guantes-atencion.jpg: brigada-salud #6
+  exposicion-portada.jpg: exposicion-riesgo-biologico #1
+  exposicion-jeringa.jpg: exposicion-riesgo-biologico #2
+  exposicion-lavado.jpg: exposicion-riesgo-biologico #6
+  trabajador-lesionado-atencion.jpg: reporte-accidentes-trabajo #1
+  epp-salud.jpg: protocolo-bioseguridad #1
+  protocolo-tapabocas.jpg: protocolo-bioseguridad #2
+  lavado-manos-clinico.jpg: protocolo-bioseguridad #4
+  guardian-desecho-aguja.jpg: protocolo-bioseguridad #5
+  protocolo-desinfeccion.jpg: protocolo-bioseguridad #7
+  brigada-primeros-auxilios.jpg: conformacion-brigadistas #1
+  brigada-practica-rcp.jpg: conformacion-brigadistas #2
+  brigadistas-camilla.jpg: conformacion-brigadistas #6
+  consulta-paciente.jpg: atencion-pacientes #1
+  atencion-recepcion.jpg: atencion-pacientes #2
+  manilla-identificacion.jpg: atencion-pacientes #8
+  entrenamiento-brigada.jpg: capacitacion-brigadistas #1
+  apreton-manos-oficina.jpg: codigo-etica #1
+  enfermera-tension-paciente.jpg: codigo-etica #5
+  portatil-bloqueado.jpg: codigo-etica #8
+  postura-escritorio.jpg: higiene-postural #1
+  ajuste-puesto.jpg: higiene-postural #5
+  toma-muestra-postura.jpg: higiene-postural #9
+  higiene-manos-clinica.jpg: lavado-manos #1
+  gel-alcoholico.jpg: lavado-manos #5
+  manos-chorro-agua.jpg: lavado-manos #7
+  reunion-equipe-salud.jpg: reglamento-interno #1
+  firma-documento.jpg: reglamento-interno #2
+  reloj-marcacion.jpg: reglamento-interno #5
+  enfermera-protegida-epp.jpg: uso-epp #1
+  epp-atencion-primaria.jpg: uso-epp #5
+  colocacion-epp-entrenamiento.jpg: uso-epp #7
+  estiramiento-brazos-sentada.jpg: pausas-activas #1
+  trabajo-computador-escritorio.jpg: pausas-activas #2
+  estiramiento-cuello-sentada.jpg: pausas-activas #7
+  enfermera-consulta-epp.jpg: induccion-sst #1
+  induccion-personal-nuevo.jpg: induccion-sst #2
+  aviso-piso-mojado-bilingue.jpg: induccion-sst #12
+  salida-emergencia-pasillo.jpg: induccion-sst #14
+  examen-medico-tension.jpg: induccion-sst #16
+  reinduccion-entrenamiento-epp.jpg: induccion-reinduccion-sst-2026 #1
+  venopuncion-toma-muestra.jpg: induccion-reinduccion-sst-2026 #6
+  simulacro-sismo-evacuacion.jpg: induccion-reinduccion-sst-2026 #10
+OK: 31 capacitaciones válidas.
+[30/10/2026, 10:41:11 a. m.] ✔ "Inducción y reinducción en Seguridad y Salud en el Trabajo 2026" creada (15 diapositivas, id induccion-reinduccion-sst-2026).
+[30/10/2026, 10:41:11 a. m.] Validando y compilando…
+Fotos en uso:
+  canecas-segregacion-hospital.jpg: pgirasa #1
+  guardian-cortopunzantes.jpg: pgirasa #8
+  almacenamiento-residuos-biologicos.jpg: pgirasa #10
+  vigia-dialogo.jpg: vigia-sst #1
+  fundamentos-senalizacion.jpg: vigia-sst #2
+  fundamentos-portada.jpg: fundamentos-sg-sst #1
+  piso-mojado.jpg: identificacion-peligros #1
+  acto-inseguro-alturas.jpg: identificacion-peligros #7
+  cableado-desordenado.jpg: identificacion-peligros #8
+  registro-evidencia.jpg: investigacion-incidentes #1
+  inspecciones-checklist.jpg: inspecciones-seguridad #1
+  vigia-inspeccion.jpg: inspecciones-seguridad #3
+  riesgo-bio-portada.jpg: riesgo-biologico #1
+  riesgo-bio-simbolo.jpg: riesgo-biologico #2
+  riesgo-bio-guantes.jpg: riesgo-biologico #5
+  emergencias-punto-encuentro.jpg: plan-emergencias #1
+  emergencias-ruta.jpg: plan-emergencias #4
+  emergencias-portada.jpg: plan-emergencias #7
+  actividad-fisica.jpg: estilos-vida-saludables #1
+  estilos-ejercicio.jpg: estilos-vida-saludables #3
+  alimentacion.jpg: estilos-vida-saludables #4
+  pausa-activa.jpg: estilos-vida-saludables #5
+  hidratacion.jpg: estilos-vida-saludables #8
+  plagas-tecnico.jpg: manejo-integrado-plagas #1
+  cucaracha.jpg: manejo-integrado-plagas #9
+  bombillo-led.jpg: ahorro-energia #1
+  energia-medidor.jpg: ahorro-energia #2
+  grifo-goteo.jpg: ahorro-agua #1
+  agua-medidor.jpg: ahorro-agua #2
+  paneles-solares.jpg: huella-carbono #1
+  huella-emisiones.jpg: huella-carbono #2
+  huella-reciclaje.jpg: huella-carbono #9
+  reunion-planeacion-equipo.jpg: planeacion-sg-sst #1
+  fuego-portada.jpg: teoria-fuego-extintores #1
+  fuego-entrenamiento.jpg: teoria-fuego-extintores #4
+  extintor-pared.jpg: teoria-fuego-extintores #8
+  liderazgo-portada.jpg: liderazgo-sst #1
+  cable-forro-roto.jpg: liderazgo-sst #6
+  botiquin-maletin.jpg: brigada-salud #1
+  brigada-salud-rcp.jpg: brigada-salud #2
+  brigadistas-guantes-atencion.jpg: brigada-salud #6
+  exposicion-portada.jpg: exposicion-riesgo-biologico #1
+  exposicion-jeringa.jpg: exposicion-riesgo-biologico #2
+  exposicion-lavado.jpg: exposicion-riesgo-biologico #6
+  trabajador-lesionado-atencion.jpg: reporte-accidentes-trabajo #1
+  epp-salud.jpg: protocolo-bioseguridad #1
+  protocolo-tapabocas.jpg: protocolo-bioseguridad #2
+  lavado-manos-clinico.jpg: protocolo-bioseguridad #4
+  guardian-desecho-aguja.jpg: protocolo-bioseguridad #5
+  protocolo-desinfeccion.jpg: protocolo-bioseguridad #7
+  brigada-primeros-auxilios.jpg: conformacion-brigadistas #1
+  brigada-practica-rcp.jpg: conformacion-brigadistas #2
+  brigadistas-camilla.jpg: conformacion-brigadistas #6
+  consulta-paciente.jpg: atencion-pacientes #1
+  atencion-recepcion.jpg: atencion-pacientes #2
+  manilla-identificacion.jpg: atencion-pacientes #8
+  entrenamiento-brigada.jpg: capacitacion-brigadistas #1
+  apreton-manos-oficina.jpg: codigo-etica #1
+  enfermera-tension-paciente.jpg: codigo-etica #5
+  portatil-bloqueado.jpg: codigo-etica #8
+  postura-escritorio.jpg: higiene-postural #1
+  ajuste-puesto.jpg: higiene-postural #5
+  toma-muestra-postura.jpg: higiene-postural #9
+  higiene-manos-clinica.jpg: lavado-manos #1
+  gel-alcoholico.jpg: lavado-manos #5
+  manos-chorro-agua.jpg: lavado-manos #7
+  reunion-equipe-salud.jpg: reglamento-interno #1
+  firma-documento.jpg: reglamento-interno #2
+  reloj-marcacion.jpg: reglamento-interno #5
+  enfermera-protegida-epp.jpg: uso-epp #1
+  epp-atencion-primaria.jpg: uso-epp #5
+  colocacion-epp-entrenamiento.jpg: uso-epp #7
+  estiramiento-brazos-sentada.jpg: pausas-activas #1
+  trabajo-computador-escritorio.jpg: pausas-activas #2
+  estiramiento-cuello-sentada.jpg: pausas-activas #7
+  enfermera-consulta-epp.jpg: induccion-sst #1
+  induccion-personal-nuevo.jpg: induccion-sst #2
+  aviso-piso-mojado-bilingue.jpg: induccion-sst #12
+  salida-emergencia-pasillo.jpg: induccion-sst #14
+  examen-medico-tension.jpg: induccion-sst #16
+  reinduccion-entrenamiento-epp.jpg: induccion-reinduccion-sst-2026 #1
+  venopuncion-toma-muestra.jpg: induccion-reinduccion-sst-2026 #6
+  simulacro-sismo-evacuacion.jpg: induccion-reinduccion-sst-2026 #10
+OK: 31 capacitaciones válidas.
+
+> capacitaciones-sanithelp@1.0.0 build
+> npm run build --prefix client
+
+
+> sanithelp-client@1.0.0 build
+> vite build
+
+[36mvite v6.4.5 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 290 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                                 [39m[1m[2m  0.78 kB[22m[1m[22m[2m │ gzip:   0.43 kB[22m
+[2mdist/[22m[32massets/logo_sanithelp-DN5M4jav.png         [39m[1m[2m 21.12 kB[22m[1m[22m
+[2mdist/[22m[32massets/icono_sanithelp-CVN97P9g.png        [39m[1m[2m 50.30 kB[22m[1m[22m
+[2mdist/[22m[35massets/index-pfXkXNJE.css                  [39m[1m[2m 39.08 kB[22m[1m[22m[2m │ gzip:   8.51 kB[22m
+[2mdist/[22m[36massets/purify.es-BwoZCkIS.js               [39m[1m[2m 22.03 kB[22m[1m[22m[2m │ gzip:   8.77 kB[22m
+[2mdist/[22m[36massets/jspdf.plugin.autotable-C6J8I0FU.js  [39m[1m[2m 39.68 kB[22m[1m[22m[2m │ gzip:  12.81 kB[22m
+[2mdist/[22m[36massets/index.es-D_Dvgp_J.js                [39m[1m[2m159.78 kB[22m[1m[22m[2m │ gzip:  53.56 kB[22m
+[2mdist/[22m[36massets/html2canvas.esm-QH1iLAAe.js         [39m[1m[2m202.38 kB[22m[1m[22m[2m │ gzip:  48.04 kB[22m
+[2mdist/[22m[36massets/jspdf.es.min-Btjo58gA.js            [39m[1m[2m358.17 kB[22m[1m[22m[2m │ gzip: 118.09 kB[22m
+[2mdist/[22m[36massets/index-HWB64FY7.js                   [39m[1m[33m581.94 kB[39m[22m[2m │ gzip: 175.76 kB[22m
+[33m
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+[32m✓ built in 16.17s[39m
+[30/10/2026, 10:41:34 a. m.] Subiendo a Vercel (producción)…
+Vercel CLI 59.26.0 (Node.js 24.14.0)
+Deploying capacitaciones-sanithelp
+Uploading [--------------------] (0.0B/3.6MB)
+Uploading [=====---------------] (931.1KB/3.6MB)
+Uploading [==========----------] (1.8MB/3.6MB)
+Uploading [===============-----] (2.7MB/3.6MB)
+Uploading [====================] (3.6MB/3.6MB)
+  Inspect         https://vercel.com/ravaloscarivan-7847s-projects/capacitaciones-sanithelp/34q3Np1dihs2j8MvfzBMM4rK228x
+  Production      https://capacitaciones-sanithelp-45poujmpc.vercel.app
+https://capacitaciones-sanithelp-45poujmpc.vercel.appBuilding…
+Building…
+Running build in Washington, D.C., USA (East) – iad1
+Build machine configuration: 2 cores, 8 GB
+Retrieving list of deployment files...
+Downloading 142 deployment files...
+Restored build cache from previous deployment (HhjmPvYLNykwvEuw2t9DFys1QpZW)
+Running "vercel build"
+Vercel CLI 65.4.0
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Running "install" command: `npm install && npm install --prefix client`...
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+up to date, audited 95 packages in 810ms
+23 packages are looking for funding
+run `npm fund` for details
+found 0 vulnerabilities
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+up to date, audited 92 packages in 2s
+10 packages are looking for funding
+run `npm fund` for details
+5 vulnerabilities (2 moderate, 2 high, 1 critical)
+To address all issues (including breaking changes), run:
+npm audit fix --force
+Run `npm audit` for details.
+npm warn install-scripts 2 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   core-js@3.51.0 (postinstall: node -e "try{require('./postinstall')}catch(e){}")
+npm warn install-scripts   esbuild@0.25.12 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+> capacitaciones-sanithelp@1.0.0 build
+> npm run build --prefix client
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+> sanithelp-client@1.0.0 build
+> vite build
+vite v6.4.5 building for production...
+transforming...
+✓ 290 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                   0.78 kB │ gzip:   0.43 kB
+dist/assets/logo_sanithelp-DN5M4jav.png          21.12 kB
+dist/assets/icono_sanithelp-CVN97P9g.png         50.30 kB
+dist/assets/index-pfXkXNJE.css                   39.08 kB │ gzip:   8.51 kB
+dist/assets/purify.es-BwoZCkIS.js                22.03 kB │ gzip:   8.77 kB
+dist/assets/jspdf.plugin.autotable-C6J8I0FU.js   39.68 kB │ gzip:  12.81 kB
+dist/assets/index.es-D_Dvgp_J.js                159.78 kB │ gzip:  53.56 kB
+dist/assets/html2canvas.esm-QH1iLAAe.js         202.38 kB │ gzip:  48.04 kB
+dist/assets/jspdf.es.min-Btjo58gA.js            358.17 kB │ gzip: 118.09 kB
+dist/assets/index-HWB64FY7.js                   581.94 kB │ gzip: 175.76 kB
+✓ built in 5.61s
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Installing dependencies...
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+up to date in 417ms
+23 packages are looking for funding
+run `npm fund` for details
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Build Completed in /vercel/output [15s]
+Deploying outputs...
+[2K[1A[2K[G  Production      https://capacitaciones-sanithelp-45poujmpc.vercel.app
+Completing…
+▲ Aliased         https://capacitaciones-sanithelp.vercel.app
+
+✓ Ready in 32s
+
+Next steps:
+- Check the deployment response:
+  vercel curl https://capacitaciones-sanithelp-45poujmpc.vercel.app
+- View build logs:
+  vercel inspect capacitaciones-sanithelp-45poujmpc.vercel.app --logs
+- Create a new deployment from the same source:
+  vercel redeploy capacitaciones-sanithelp-45poujmpc.vercel.app
+[30/10/2026, 10:42:10 a. m.] ✔ Publicado. Las capacitaciones nuevas ya se ven en el aplicativo.
+Fotos en uso:
+  canecas-segregacion-hospital.jpg: pgirasa #1
+  guardian-cortopunzantes.jpg: pgirasa #8
+  almacenamiento-residuos-biologicos.jpg: pgirasa #10
+  vigia-dialogo.jpg: vigia-sst #1
+  fundamentos-senalizacion.jpg: vigia-sst #2
+  fundamentos-portada.jpg: fundamentos-sg-sst #1
+  piso-mojado.jpg: identificacion-peligros #1
+  acto-inseguro-alturas.jpg: identificacion-peligros #7
+  cableado-desordenado.jpg: identificacion-peligros #8
+  registro-evidencia.jpg: investigacion-incidentes #1
+  inspecciones-checklist.jpg: inspecciones-seguridad #1
+  vigia-inspeccion.jpg: inspecciones-seguridad #3
+  riesgo-bio-portada.jpg: riesgo-biologico #1
+  riesgo-bio-simbolo.jpg: riesgo-biologico #2
+  riesgo-bio-guantes.jpg: riesgo-biologico #5
+  emergencias-punto-encuentro.jpg: plan-emergencias #1
+  emergencias-ruta.jpg: plan-emergencias #4
+  emergencias-portada.jpg: plan-emergencias #7
+  actividad-fisica.jpg: estilos-vida-saludables #1
+  estilos-ejercicio.jpg: estilos-vida-saludables #3
+  alimentacion.jpg: estilos-vida-saludables #4
+  pausa-activa.jpg: estilos-vida-saludables #5
+  hidratacion.jpg: estilos-vida-saludables #8
+  plagas-tecnico.jpg: manejo-integrado-plagas #1
+  cucaracha.jpg: manejo-integrado-plagas #9
+  bombillo-led.jpg: ahorro-energia #1
+  energia-medidor.jpg: ahorro-energia #2
+  grifo-goteo.jpg: ahorro-agua #1
+  agua-medidor.jpg: ahorro-agua #2
+  paneles-solares.jpg: huella-carbono #1
+  huella-emisiones.jpg: huella-carbono #2
+  huella-reciclaje.jpg: huella-carbono #9
+  reunion-planeacion-equipo.jpg: planeacion-sg-sst #1
+  fuego-portada.jpg: teoria-fuego-extintores #1
+  fuego-entrenamiento.jpg: teoria-fuego-extintores #4
+  extintor-pared.jpg: teoria-fuego-extintores #8
+  liderazgo-portada.jpg: liderazgo-sst #1
+  cable-forro-roto.jpg: liderazgo-sst #6
+  botiquin-maletin.jpg: brigada-salud #1
+  brigada-salud-rcp.jpg: brigada-salud #2
+  brigadistas-guantes-atencion.jpg: brigada-salud #6
+  exposicion-portada.jpg: exposicion-riesgo-biologico #1
+  exposicion-jeringa.jpg: exposicion-riesgo-biologico #2
+  exposicion-lavado.jpg: exposicion-riesgo-biologico #6
+  trabajador-lesionado-atencion.jpg: reporte-accidentes-trabajo #1
+  epp-salud.jpg: protocolo-bioseguridad #1
+  protocolo-tapabocas.jpg: protocolo-bioseguridad #2
+  lavado-manos-clinico.jpg: protocolo-bioseguridad #4
+  guardian-desecho-aguja.jpg: protocolo-bioseguridad #5
+  protocolo-desinfeccion.jpg: protocolo-bioseguridad #7
+  brigada-primeros-auxilios.jpg: conformacion-brigadistas #1
+  brigada-practica-rcp.jpg: conformacion-brigadistas #2
+  brigadistas-camilla.jpg: conformacion-brigadistas #6
+  consulta-paciente.jpg: atencion-pacientes #1
+  atencion-recepcion.jpg: atencion-pacientes #2
+  manilla-identificacion.jpg: atencion-pacientes #8
+  entrenamiento-brigada.jpg: capacitacion-brigadistas #1
+  apreton-manos-oficina.jpg: codigo-etica #1
+  enfermera-tension-paciente.jpg: codigo-etica #5
+  portatil-bloqueado.jpg: codigo-etica #8
+  postura-escritorio.jpg: higiene-postural #1
+  ajuste-puesto.jpg: higiene-postural #5
+  toma-muestra-postura.jpg: higiene-postural #9
+  higiene-manos-clinica.jpg: lavado-manos #1
+  gel-alcoholico.jpg: lavado-manos #5
+  manos-chorro-agua.jpg: lavado-manos #7
+  reunion-equipe-salud.jpg: reglamento-interno #1
+  firma-documento.jpg: reglamento-interno #2
+  reloj-marcacion.jpg: reglamento-interno #5
+  enfermera-protegida-epp.jpg: uso-epp #1
+  epp-atencion-primaria.jpg: uso-epp #5
+  colocacion-epp-entrenamiento.jpg: uso-epp #7
+  estiramiento-brazos-sentada.jpg: pausas-activas #1
+  trabajo-computador-escritorio.jpg: pausas-activas #2
+  estiramiento-cuello-sentada.jpg: pausas-activas #7
+  reinduccion-entrenamiento-epp.jpg: induccion-reinduccion-sst-2026 #1
+  venopuncion-toma-muestra.jpg: induccion-reinduccion-sst-2026 #6
+  simulacro-sismo-evacuacion.jpg: induccion-reinduccion-sst-2026 #10
+OK: 30 capacitaciones válidas.
+[30/10/2026, 10:42:13 a. m.] ✔ "induccion-sst" se eliminó permanentemente (fotos a la papelera: enfermera-consulta-epp.jpg, induccion-personal-nuevo.jpg, aviso-piso-mojado-bilingue.jpg, salida-emergencia-pasillo.jpg, examen-medico-tension.jpg).
+[30/10/2026, 10:42:13 a. m.] Validando y compilando…
+Fotos en uso:
+  canecas-segregacion-hospital.jpg: pgirasa #1
+  guardian-cortopunzantes.jpg: pgirasa #8
+  almacenamiento-residuos-biologicos.jpg: pgirasa #10
+  vigia-dialogo.jpg: vigia-sst #1
+  fundamentos-senalizacion.jpg: vigia-sst #2
+  fundamentos-portada.jpg: fundamentos-sg-sst #1
+  piso-mojado.jpg: identificacion-peligros #1
+  acto-inseguro-alturas.jpg: identificacion-peligros #7
+  cableado-desordenado.jpg: identificacion-peligros #8
+  registro-evidencia.jpg: investigacion-incidentes #1
+  inspecciones-checklist.jpg: inspecciones-seguridad #1
+  vigia-inspeccion.jpg: inspecciones-seguridad #3
+  riesgo-bio-portada.jpg: riesgo-biologico #1
+  riesgo-bio-simbolo.jpg: riesgo-biologico #2
+  riesgo-bio-guantes.jpg: riesgo-biologico #5
+  emergencias-punto-encuentro.jpg: plan-emergencias #1
+  emergencias-ruta.jpg: plan-emergencias #4
+  emergencias-portada.jpg: plan-emergencias #7
+  actividad-fisica.jpg: estilos-vida-saludables #1
+  estilos-ejercicio.jpg: estilos-vida-saludables #3
+  alimentacion.jpg: estilos-vida-saludables #4
+  pausa-activa.jpg: estilos-vida-saludables #5
+  hidratacion.jpg: estilos-vida-saludables #8
+  plagas-tecnico.jpg: manejo-integrado-plagas #1
+  cucaracha.jpg: manejo-integrado-plagas #9
+  bombillo-led.jpg: ahorro-energia #1
+  energia-medidor.jpg: ahorro-energia #2
+  grifo-goteo.jpg: ahorro-agua #1
+  agua-medidor.jpg: ahorro-agua #2
+  paneles-solares.jpg: huella-carbono #1
+  huella-emisiones.jpg: huella-carbono #2
+  huella-reciclaje.jpg: huella-carbono #9
+  reunion-planeacion-equipo.jpg: planeacion-sg-sst #1
+  fuego-portada.jpg: teoria-fuego-extintores #1
+  fuego-entrenamiento.jpg: teoria-fuego-extintores #4
+  extintor-pared.jpg: teoria-fuego-extintores #8
+  liderazgo-portada.jpg: liderazgo-sst #1
+  cable-forro-roto.jpg: liderazgo-sst #6
+  botiquin-maletin.jpg: brigada-salud #1
+  brigada-salud-rcp.jpg: brigada-salud #2
+  brigadistas-guantes-atencion.jpg: brigada-salud #6
+  exposicion-portada.jpg: exposicion-riesgo-biologico #1
+  exposicion-jeringa.jpg: exposicion-riesgo-biologico #2
+  exposicion-lavado.jpg: exposicion-riesgo-biologico #6
+  trabajador-lesionado-atencion.jpg: reporte-accidentes-trabajo #1
+  epp-salud.jpg: protocolo-bioseguridad #1
+  protocolo-tapabocas.jpg: protocolo-bioseguridad #2
+  lavado-manos-clinico.jpg: protocolo-bioseguridad #4
+  guardian-desecho-aguja.jpg: protocolo-bioseguridad #5
+  protocolo-desinfeccion.jpg: protocolo-bioseguridad #7
+  brigada-primeros-auxilios.jpg: conformacion-brigadistas #1
+  brigada-practica-rcp.jpg: conformacion-brigadistas #2
+  brigadistas-camilla.jpg: conformacion-brigadistas #6
+  consulta-paciente.jpg: atencion-pacientes #1
+  atencion-recepcion.jpg: atencion-pacientes #2
+  manilla-identificacion.jpg: atencion-pacientes #8
+  entrenamiento-brigada.jpg: capacitacion-brigadistas #1
+  apreton-manos-oficina.jpg: codigo-etica #1
+  enfermera-tension-paciente.jpg: codigo-etica #5
+  portatil-bloqueado.jpg: codigo-etica #8
+  postura-escritorio.jpg: higiene-postural #1
+  ajuste-puesto.jpg: higiene-postural #5
+  toma-muestra-postura.jpg: higiene-postural #9
+  higiene-manos-clinica.jpg: lavado-manos #1
+  gel-alcoholico.jpg: lavado-manos #5
+  manos-chorro-agua.jpg: lavado-manos #7
+  reunion-equipe-salud.jpg: reglamento-interno #1
+  firma-documento.jpg: reglamento-interno #2
+  reloj-marcacion.jpg: reglamento-interno #5
+  enfermera-protegida-epp.jpg: uso-epp #1
+  epp-atencion-primaria.jpg: uso-epp #5
+  colocacion-epp-entrenamiento.jpg: uso-epp #7
+  estiramiento-brazos-sentada.jpg: pausas-activas #1
+  trabajo-computador-escritorio.jpg: pausas-activas #2
+  estiramiento-cuello-sentada.jpg: pausas-activas #7
+  reinduccion-entrenamiento-epp.jpg: induccion-reinduccion-sst-2026 #1
+  venopuncion-toma-muestra.jpg: induccion-reinduccion-sst-2026 #6
+  simulacro-sismo-evacuacion.jpg: induccion-reinduccion-sst-2026 #10
+OK: 30 capacitaciones válidas.
+
+> capacitaciones-sanithelp@1.0.0 build
+> npm run build --prefix client
+
+
+> sanithelp-client@1.0.0 build
+> vite build
+
+[36mvite v6.4.5 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 290 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                                 [39m[1m[2m  0.78 kB[22m[1m[22m[2m │ gzip:   0.42 kB[22m
+[2mdist/[22m[32massets/logo_sanithelp-DN5M4jav.png         [39m[1m[2m 21.12 kB[22m[1m[22m
+[2mdist/[22m[32massets/icono_sanithelp-CVN97P9g.png        [39m[1m[2m 50.30 kB[22m[1m[22m
+[2mdist/[22m[35massets/index-pfXkXNJE.css                  [39m[1m[2m 39.08 kB[22m[1m[22m[2m │ gzip:   8.51 kB[22m
+[2mdist/[22m[36massets/purify.es-BwoZCkIS.js               [39m[1m[2m 22.03 kB[22m[1m[22m[2m │ gzip:   8.77 kB[22m
+[2mdist/[22m[36massets/jspdf.plugin.autotable-DonBVhJV.js  [39m[1m[2m 39.68 kB[22m[1m[22m[2m │ gzip:  12.81 kB[22m
+[2mdist/[22m[36massets/index.es-C4FN52a5.js                [39m[1m[2m159.78 kB[22m[1m[22m[2m │ gzip:  53.56 kB[22m
+[2mdist/[22m[36massets/html2canvas.esm-QH1iLAAe.js         [39m[1m[2m202.38 kB[22m[1m[22m[2m │ gzip:  48.04 kB[22m
+[2mdist/[22m[36massets/jspdf.es.min-B2vmyrhW.js            [39m[1m[2m358.17 kB[22m[1m[22m[2m │ gzip: 118.09 kB[22m
+[2mdist/[22m[36massets/index-D-bRWnXr.js                   [39m[1m[33m562.53 kB[39m[22m[2m │ gzip: 171.33 kB[22m
+[33m
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+[32m✓ built in 8.48s[39m
+[30/10/2026, 10:42:27 a. m.] Subiendo a Vercel (producción)…
+Vercel CLI 59.26.0 (Node.js 24.14.0)
+Deploying capacitaciones-sanithelp
+Uploading [--------------------] (0.0B/305.4KB)
+Uploading [=====---------------] (85.8KB/305.4KB)
+Uploading [==========----------] (154.4KB/305.4KB)
+Uploading [===============-----] (234.4KB/305.4KB)
+Uploading [====================] (305.4KB/305.4KB)
+  Inspect         https://vercel.com/ravaloscarivan-7847s-projects/capacitaciones-sanithelp/8g41VdVF88Y56L3CZF6Qke4gdmPZ
+  Production      https://capacitaciones-sanithelp-d7j4wke18.vercel.app
+https://capacitaciones-sanithelp-d7j4wke18.vercel.appBuilding…
+Building…
+Running build in Washington, D.C., USA (East) – iad1
+Build machine configuration: 2 cores, 8 GB
+Retrieving list of deployment files...
+Downloading 137 deployment files...
+Restored build cache from previous deployment (34q3Np1dihs2j8MvfzBMM4rK228x)
+Running "vercel build"
+Vercel CLI 65.4.0
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Running "install" command: `npm install && npm install --prefix client`...
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+up to date, audited 95 packages in 959ms
+23 packages are looking for funding
+run `npm fund` for details
+found 0 vulnerabilities
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+up to date, audited 92 packages in 2s
+10 packages are looking for funding
+run `npm fund` for details
+5 vulnerabilities (2 moderate, 2 high, 1 critical)
+To address all issues (including breaking changes), run:
+npm audit fix --force
+Run `npm audit` for details.
+npm warn install-scripts 2 packages have install scripts not yet covered by allowScripts:
+npm warn install-scripts   core-js@3.51.0 (postinstall: node -e "try{require('./postinstall')}catch(e){}")
+npm warn install-scripts   esbuild@0.25.12 (postinstall: node install.js)
+npm warn install-scripts
+npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+> capacitaciones-sanithelp@1.0.0 build
+> npm run build --prefix client
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+> sanithelp-client@1.0.0 build
+> vite build
+vite v6.4.5 building for production...
+transforming...
+✓ 290 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                   0.78 kB │ gzip:   0.42 kB
+dist/assets/logo_sanithelp-DN5M4jav.png          21.12 kB
+dist/assets/icono_sanithelp-CVN97P9g.png         50.30 kB
+dist/assets/index-pfXkXNJE.css                   39.08 kB │ gzip:   8.51 kB
+dist/assets/purify.es-BwoZCkIS.js                22.03 kB │ gzip:   8.77 kB
+dist/assets/jspdf.plugin.autotable-DonBVhJV.js   39.68 kB │ gzip:  12.81 kB
+dist/assets/index.es-C4FN52a5.js                159.78 kB │ gzip:  53.56 kB
+dist/assets/html2canvas.esm-QH1iLAAe.js         202.38 kB │ gzip:  48.04 kB
+dist/assets/jspdf.es.min-B2vmyrhW.js            358.17 kB │ gzip: 118.09 kB
+dist/assets/index-D-bRWnXr.js                   562.53 kB │ gzip: 171.33 kB
+✓ built in 5.15s
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Installing dependencies...
+npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+up to date in 403ms
+23 packages are looking for funding
+run `npm fund` for details
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Warning: Detected "engines": { "node": ">=20" } in your `package.json` that will automatically upgrade when a new major Node.js Version is released. Learn More: https://vercel.link/node-version
+Build Completed in /vercel/output [13s]
+Deploying outputs...
+[2K[1A[2K[G  Production      https://capacitaciones-sanithelp-d7j4wke18.vercel.app
+Completing…
+▲ Aliased         https://capacitaciones-sanithelp.vercel.app
+
+✓ Ready in 26s
+
+Next steps:
+- Check the deployment response:
+  vercel curl https://capacitaciones-sanithelp-d7j4wke18.vercel.app
+- View build logs:
+  vercel inspect capacitaciones-sanithelp-d7j4wke18.vercel.app --logs
+- Create a new deployment from the same source:
+  vercel redeploy capacitaciones-sanithelp-d7j4wke18.vercel.app
+[30/10/2026, 10:43:01 a. m.] ✔ Publicado. Las capacitaciones nuevas ya se ven en el aplicativo.
+[30/10/2026, 10:46:19 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 10:46:23 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 10:52:19 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 10:52:23 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 11:10:19 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 11:10:23 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 11:22:19 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 11:22:23 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 11:52:20 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 11:52:23 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 11:58:20 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 11:58:23 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 12:10:20 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 12:10:23 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 12:34:20 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 12:34:24 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 1:40:22 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 2:10:22 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 2:10:25 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 2:40:27 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 2:40:28 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 3:04:26 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 3:04:28 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 3:16:26 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 3:16:28 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 3:28:27 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 3:28:28 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 3:40:27 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 3:40:28 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 4:10:27 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[30/10/2026, 4:10:28 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[3/11/2026, 8:53:36 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 8:53:49 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 8:53:49 a. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+[3/11/2026, 8:57:09 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 9:11:02 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 9:16:32 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 9:22:03 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 9:44:03 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 9:55:03 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 10:00:32 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 10:11:33 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 10:17:05 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 10:22:33 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 10:28:05 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 10:33:33 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 10:50:05 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 10:50:10 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 11:28:08 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 11:28:10 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 11:55:33 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 12:06:33 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 12:12:06 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 12:12:11 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 12:17:34 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 12:23:06 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 12:23:11 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 12:28:34 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 1:18:06 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 1:18:11 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 1:27:06 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 2:08:02 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 2:19:10 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 2:19:15 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 2:42:04 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 2:54:05 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 3:10:27 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 3:48:41 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 3:59:41 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 4:05:39 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 4:10:39 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 4:22:01 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 4:27:21 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 4:32:40 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 4:54:32 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 4:54:33 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 4:57:22 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[3/11/2026, 4:59:23 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[4/11/2026, 8:09:05 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 8:09:12 a. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+[4/11/2026, 8:14:16 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 8:47:23 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 9:04:16 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 9:10:18 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 9:15:48 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 9:21:07 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 9:26:48 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 9:32:22 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 9:37:51 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 9:48:51 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 9:53:03 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 9:59:29 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 10:11:21 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 10:16:40 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 10:16:45 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 10:33:01 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 10:38:28 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 10:59:15 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 11:19:16 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 11:20:30 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 11:33:03 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 11:41:18 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 11:41:21 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 11:59:28 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 11:59:31 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[4/11/2026, 12:01:46 p. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+[4/11/2026, 12:04:57 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 12:04:57 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 12:10:57 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 12:10:57 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 12:22:57 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 12:22:57 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 12:34:57 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 12:34:57 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 12:40:57 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 12:40:57 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 12:46:57 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 12:46:57 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 1:10:57 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 1:10:58 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 1:39:07 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 1:39:57 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 1:41:32 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 1:50:12 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 1:56:01 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 2:02:02 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 2:08:24 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 2:08:28 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 2:24:26 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 2:30:07 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 2:51:37 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 3:02:24 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 3:48:40 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 3:51:38 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 3:51:39 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 3:57:33 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 3:57:40 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 4:03:32 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[4/11/2026, 4:03:36 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[5/11/2026, 8:35:13 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[5/11/2026, 8:35:21 a. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+[5/11/2026, 9:16:39 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[5/11/2026, 9:16:42 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[5/11/2026, 9:28:39 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[5/11/2026, 9:28:42 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[5/11/2026, 9:45:39 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[5/11/2026, 9:45:43 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[5/11/2026, 9:57:39 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[5/11/2026, 9:57:42 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[5/11/2026, 10:21:40 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[5/11/2026, 10:21:43 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[6/11/2026, 8:02:55 a. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+[6/11/2026, 8:19:14 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 8:41:16 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 9:03:25 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 9:28:16 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 9:47:26 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 10:42:26 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 10:48:17 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 10:54:17 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 11:11:17 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 11:33:26 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 11:50:18 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 11:56:18 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 12:13:18 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 12:30:18 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 12:36:18 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 12:42:18 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 12:48:18 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 1:10:27 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 1:32:27 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 1:38:18 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 2:00:27 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 2:11:27 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 2:17:19 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 2:28:28 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 2:34:21 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 2:51:19 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 2:51:25 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 2:57:20 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 2:57:25 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 3:03:20 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 3:03:25 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 3:36:27 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[6/11/2026, 4:09:27 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[9/11/2026, 8:04:27 a. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+[9/11/2026, 8:15:40 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 8:21:08 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 8:31:40 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 8:31:51 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 8:42:40 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 8:53:40 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 8:59:08 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 9:10:09 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 9:15:40 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 9:21:09 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 9:26:46 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 9:43:09 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 9:54:09 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 10:05:09 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 10:27:09 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 10:43:42 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 10:49:09 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 10:54:41 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 11:22:10 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 12:11:42 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 12:17:10 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 12:44:42 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 2:30:56 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 2:36:30 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 2:41:55 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 2:58:31 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 3:42:29 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 3:53:29 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 4:15:48 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 4:32:33 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 4:48:56 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 4:59:57 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 5:05:48 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[9/11/2026, 5:05:51 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[10/11/2026, 8:14:04 a. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+[10/11/2026, 8:30:18 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 8:41:18 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 8:52:19 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 9:08:35 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 9:52:35 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 10:03:35 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 11:09:20 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 1:49:29 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 2:00:37 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 2:06:29 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 2:17:37 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 2:56:30 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 3:02:30 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 3:08:30 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 3:14:33 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 3:25:40 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 3:31:37 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 3:31:40 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 4:13:40 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 4:13:41 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 4:43:40 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 4:43:41 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 4:55:41 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 4:55:41 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 4:59:41 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 5:01:40 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 5:01:41 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 5:19:41 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 5:19:41 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[10/11/2026, 5:20:41 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[11/11/2026, 8:14:11 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 8:14:17 a. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+[11/11/2026, 8:19:29 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 8:25:29 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 8:42:10 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 8:47:43 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 8:53:10 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 9:04:10 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 9:09:43 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 9:15:10 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 9:20:43 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 9:26:10 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 9:29:43 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 9:29:44 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 9:31:43 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 9:37:10 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 10:04:43 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 10:10:10 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 11:16:11 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 11:27:11 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 11:32:47 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 11:38:11 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 11:43:48 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 11:54:48 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 12:05:49 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 12:11:12 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 12:16:49 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 12:38:49 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 12:49:49 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 12:55:12 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 1:06:12 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 1:55:50 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 2:01:13 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 3:07:18 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 3:23:52 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 3:23:57 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 3:29:18 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 3:34:52 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 3:34:57 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 4:56:52 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 5:02:23 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[11/11/2026, 5:07:53 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[12/11/2026, 8:37:30 a. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+[12/11/2026, 8:48:49 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 8:54:49 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 9:00:49 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 9:12:02 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 9:17:54 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 9:23:50 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 9:35:03 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 9:40:51 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 9:46:51 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 9:58:03 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 10:09:03 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 10:14:51 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 10:20:51 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 10:26:51 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 10:38:03 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 10:54:51 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 11:11:52 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 11:28:52 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 11:45:53 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 12:08:04 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 12:13:53 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 12:35:53 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 12:35:59 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 12:41:53 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 12:41:59 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 12:53:04 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 1:04:04 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 1:09:53 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 1:09:59 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 1:26:54 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 1:26:59 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 1:32:55 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 1:49:54 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 1:49:59 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 2:06:55 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 2:06:59 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 2:12:54 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 2:12:59 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 2:24:05 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 2:40:54 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 2:40:59 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 3:19:56 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 4:09:56 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 4:21:06 p. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[12/11/2026, 4:59:56 p. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+
+> capacitaciones-sanithelp@1.0.0 vigilar
+> node --env-file-if-exists=.env.local scripts/vigilar-capacitaciones.js
+
+[13/11/2026, 8:02:36 a. m.] Vigilando C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES. Copie ahí las capacitaciones (PowerPoint, PDF o Word). Ctrl+C para detener.
+[13/11/2026, 8:08:03 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[13/11/2026, 8:13:17 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[13/11/2026, 8:24:17 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+[13/11/2026, 8:30:05 a. m.] No se pudo consultar las capacitaciones por borrar: Error connecting to database: TypeError: fetch failed
+[13/11/2026, 8:30:10 a. m.] No se pudo informar el estado al Administrador: Error connecting to database: TypeError: fetch failed
+node:fs:1569
+  const result = binding.readdir(
+                         ^
+
+Error: ENOENT: no such file or directory, scandir 'C:\Users\raval\CAPACITACIONES_SANITHELP\CAPACITACIONES'
+    at readdirSync (node:fs:1569:26)
+    at retirarBorradas (file:///C:/Users/raval/CAPACITACIONES_SANITHELP/scripts/vigilar-capacitaciones.js:172:21)
+    at Timeout.procesar [as _onTimeout] (file:///C:/Users/raval/CAPACITACIONES_SANITHELP/scripts/vigilar-capacitaciones.js:309:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'C:\\Users\\raval\\CAPACITACIONES_SANITHELP\\CAPACITACIONES'
+}
+
+Node.js v24.14.0
